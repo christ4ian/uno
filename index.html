@@ -283,265 +283,282 @@ button, .btn, .mode, .mini {
   .dialog, .helpdialog { padding: 20px; gap: 14px; }
 }
 
-/* === Light Theme === */
+/* === Light Theme (Warm Tabletop Studio Palette) === */
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #f3f5fa;
+  --bg: #f6f4ef;
   --panel: #ffffff;
-  --line: #cfd7e6;
-  --muted: #5a657d;
-  --accent: #e09a12;
+  --line: #e2ddd3;
+  --muted: #686259;
+  --accent: #e03a4b;
 }
 :root[data-theme="light"] body {
-  background: radial-gradient(ellipse at 80% 0, #e6dcff 0, transparent 42%), radial-gradient(ellipse at 8% 24%, #dbeaff 0, transparent 48%), #f3f5fa;
-  color: #171d2e;
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(224, 58, 75, 0.09) 0, transparent 44%),
+    radial-gradient(ellipse at 8% 24%, rgba(21, 128, 61, 0.08) 0, transparent 48%),
+    #f6f4ef;
+  color: #1c1917;
 }
 :root[data-theme="light"] header {
-  border-bottom-color: rgba(23, 29, 46, 0.1);
+  border-bottom-color: rgba(28, 25, 23, 0.09);
 }
 :root[data-theme="light"] .logo {
-  color: #eab020;
-  text-shadow: 2px 2px #e44855;
+  color: #f4b400;
+  text-shadow: 2px 2px #e03a4b;
 }
 :root[data-theme="light"] .logo span {
-  color: #273047;
+  color: #292524;
 }
 :root[data-theme="light"] .tag {
   background: #ffffff;
-  border-color: #cfd7e6;
-  color: #4b566e;
+  border-color: #dfd9ce;
+  color: #44403c;
 }
 :root[data-theme="light"] .eyebrow {
-  color: #b07300;
+  color: #d62839;
 }
 :root[data-theme="light"] .hero h1 em {
-  color: #d88d00;
+  color: #e03a4b;
 }
 :root[data-theme="light"] .panel {
-  background: linear-gradient(150deg, #ffffff, #f7f9fd 80%);
-  border-color: #d3dbe9;
-  box-shadow: 0 4px 0 #dce3f0, 0 14px 32px rgba(24, 34, 64, 0.08);
+  background: #ffffff;
+  border-color: #e2ddd3;
+  box-shadow: 0 2px 0 #dcd6ca, 0 12px 28px rgba(28, 25, 23, 0.06);
 }
 :root[data-theme="light"] .btn {
-  background: #e6ecf6;
-  color: #171d2e;
+  background: #efece4;
+  color: #1c1917;
 }
 :root[data-theme="light"] .btn:hover:not(:disabled) {
-  background: #d8e1f0;
+  background: #e4dfd4;
 }
 :root[data-theme="light"] .btn.primary {
-  background: linear-gradient(150deg, #ffe799, #ffbe3b);
-  color: #2b1c0e;
-  box-shadow: 0 4px 0 #c98c24, 0 6px 14px rgba(224, 154, 18, 0.25);
+  background: linear-gradient(180deg, #ffd44d, #f5b418);
+  color: #1c1917;
+  box-shadow: 0 3px 0 #c98806, 0 6px 14px rgba(245, 180, 24, 0.24);
+}
+:root[data-theme="light"] .btn.primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, #ffdd6e, #f7bd2e);
 }
 :root[data-theme="light"] .btn.ghost {
   background: #ffffff;
-  border-color: #c8d2e4;
-  color: #1b2234;
+  border-color: #d8d2c6;
+  color: #292524;
 }
-:root[data-theme="light"] .btn.danger {
-  background: #fde8ec;
-  color: #a61d34;
+:root[data-theme="light"] .btn.ghost:hover:not(:disabled) {
+  background: #f5f2eb;
+}
+:root[data-theme="light"] .btn.danger,
+:root[data-theme="light"] .mini.danger {
+  background: #fee2e2;
+  color: #b91c1c;
 }
 :root[data-theme="light"] .mini {
-  background: #e9eef7;
-  color: #21293d;
+  background: #efece4;
+  color: #292524;
 }
-:root[data-theme="light"] .mini.danger {
-  background: #fde8ec;
-  color: #a61d34;
+:root[data-theme="light"] .mini:hover:not(:disabled) {
+  background: #e3ded4;
 }
 :root[data-theme="light"] .mode {
-  background: linear-gradient(140deg, #ffffff, #f2f5fb);
-  border-color: #cfd8e8;
-  box-shadow: 0 3px 0 #d5deed;
-  color: #171d2e;
+  background: linear-gradient(180deg, #ffffff, #faf8f4);
+  border-color: #e0dbd0;
+  box-shadow: 0 2px 0 #dad4c8;
+  color: #1c1917;
 }
 :root[data-theme="light"] .mode:hover {
-  background: linear-gradient(140deg, #ffffff, #e9effa);
+  background: #f6f3ec;
+  border-color: #cfc8ba;
 }
 :root[data-theme="light"] .mode .ico {
-  background: linear-gradient(135deg, #ebe6ff, #dce8ff);
-  color: #463a7e;
-  box-shadow: inset 0 1px 0 #ffffff, 0 3px 7px rgba(32, 42, 74, 0.08);
+  background: #fef3c7;
+  color: #b45309;
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(28, 25, 23, 0.06);
 }
 :root[data-theme="light"] input,
 :root[data-theme="light"] select {
-  background: #ffffff;
-  border-color: #c7d1e3;
-  color: #171d2e;
+  background: #fcfbf8;
+  border-color: #d6d0c4;
+  color: #1c1917;
 }
 :root[data-theme="light"] input::placeholder {
-  color: #8b95ab;
+  color: #9b9489;
 }
 :root[data-theme="light"] input:focus,
 :root[data-theme="light"] input:focus-visible,
 :root[data-theme="light"] select:focus,
 :root[data-theme="light"] select:focus-visible {
-  border-color: #d99410;
-  box-shadow: 0 0 0 3px rgba(224, 154, 18, 0.22);
+  background: #ffffff;
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.16);
 }
 :root[data-theme="light"] .reqbadge {
-  background: #fff4d4;
-  color: #9b6400;
-  border-color: #ebd089;
+  background: #fef2f2;
+  color: #c81e32;
+  border-color: #fecaca;
 }
 :root[data-theme="light"] .fielderr,
 :root[data-theme="light"] .error {
-  color: #c9263c;
+  color: #c81e32;
 }
 :root[data-theme="light"] .helpbtn {
   background: #ffffff;
-  border-color: #c5d0e2;
-  color: #2b354d;
+  border-color: #d8d2c6;
+  color: #44403c;
 }
 :root[data-theme="light"] .helpbtn:hover {
-  background: #e8eef8;
-  color: #171d2e;
+  background: #efece4;
+  color: #1c1917;
 }
 :root[data-theme="light"] .lobbyhero {
-  background: radial-gradient(ellipse at 80% 20%, #e4d5ff, transparent 60%), linear-gradient(120deg, #f5f0ff, #eef2ff 65%, #e5ecff);
-  border-color: #cbbee8;
-  box-shadow: 0 5px 0 #d8d1eb, 0 14px 30px rgba(38, 28, 72, 0.09);
-  color: #1b1730;
+  background: radial-gradient(ellipse at 85% 20%, rgba(244, 180, 0, 0.14), transparent 55%), linear-gradient(135deg, #fffdf9, #f5f2ea);
+  border-color: #e2dcd0;
+  box-shadow: 0 3px 0 #dad4c7, 0 12px 26px rgba(28, 25, 23, 0.06);
+  color: #1c1917;
 }
 :root[data-theme="light"] .lobbyintro p {
-  color: #4a4566;
+  color: #57534e;
 }
 :root[data-theme="light"] .lobbygrid .sectionlabel {
-  color: #6a42c4;
+  color: #15803d;
 }
 :root[data-theme="light"] .countbadge {
-  background: #fff6dc;
-  border-color: #e4c778;
-  color: #825600;
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #166534;
 }
 :root[data-theme="light"] .seatmeter i {
-  background: #dce3f0;
+  background: #e5e1d8;
+}
+:root[data-theme="light"] .seatmeter .filled {
+  background: linear-gradient(90deg, #16a34a, #0ea5e9);
 }
 :root[data-theme="light"] .player {
-  background: linear-gradient(135deg, #ffffff, #f3f6fc);
-  border-color: #d3dce9;
-  box-shadow: 0 3px 0 #dce3ef;
-  color: #171d2e;
+  background: #faf9f6;
+  border-color: #e4dfd5;
+  box-shadow: 0 2px 0 #ded9ce;
+  color: #1c1917;
 }
 :root[data-theme="light"] .who small {
-  color: #5b667d;
+  color: #686259;
 }
 :root[data-theme="light"] .seatindex {
-  color: #5e6a82;
+  color: #78716c;
 }
 :root[data-theme="light"] .notice {
-  background: #fff8e2;
-  border-color: #ecd189;
-  color: #6b4e0b;
+  background: #fef9e7;
+  border-color: #ebd89b;
+  color: #57430d;
 }
 :root[data-theme="light"] .roomcode {
-  color: #b47400;
+  color: #1c1917;
 }
 :root[data-theme="light"] .settingsintro {
-  color: #4e5970;
+  color: #57534e;
 }
 :root[data-theme="light"] .rule {
-  border-color: #e2e8f2;
+  border-color: #ece8de;
 }
 :root[data-theme="light"] .rule small,
 :root[data-theme="light"] .switchwrap span {
-  color: #5a657d;
+  color: #686259;
 }
 :root[data-theme="light"] .switch {
-  background: #c7d1e2;
+  background: #d6d0c4;
 }
 :root[data-theme="light"] .switch.on {
-  background: #23b881;
+  background: #16a34a;
 }
 :root[data-theme="light"] .startbar {
   background: #ffffff;
-  border-color: #cfd8e8;
-  box-shadow: 0 8px 26px rgba(24, 34, 64, 0.12);
+  border-color: #ded8cc;
+  box-shadow: 0 8px 26px rgba(28, 25, 23, 0.1);
 }
 :root[data-theme="light"] .startbar small {
-  color: #5a657d;
+  color: #686259;
 }
 :root[data-theme="light"] .table {
-  box-shadow: 0 12px 30px rgba(14, 42, 46, 0.18);
+  background: radial-gradient(ellipse at 50% 43%, #1f685b, #144c47 62%, #0e3836);
+  border: 2px solid #c7c0b2;
+  border-bottom: 5px solid #aba394;
+  box-shadow: 0 12px 28px rgba(28, 25, 23, 0.14);
 }
 :root[data-theme="light"] .table .seatindex {
   color: #b0c6d2;
 }
 :root[data-theme="light"] .side .log div {
-  color: #364056;
-  border-left-color: #b8c4d9;
+  color: #44403c;
+  border-left-color: #d6d0c4;
 }
 :root[data-theme="light"] .mobilelog {
   background: #ffffff;
-  border-color: #d0d9e8;
-  color: #171d2e;
+  border-color: #e0dbd0;
+  color: #1c1917;
 }
 :root[data-theme="light"] .handpanel {
-  border-color: #cfd8e8;
+  border-color: #e2ddd3;
 }
 :root[data-theme="light"] .handpanel.mine {
-  border-color: #e09a12;
-  box-shadow: 0 0 22px rgba(224, 154, 18, 0.16);
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15), 0 10px 24px rgba(22, 163, 74, 0.08);
 }
 :root[data-theme="light"] .actionhint {
-  color: #4d5870;
+  color: #57534e;
 }
 :root[data-theme="light"] .turnpill:before {
-  background: #7c879e;
-  box-shadow: 0 0 0 4px rgba(124, 135, 158, 0.18);
+  background: #a8a29e;
+  box-shadow: 0 0 0 4px rgba(168, 162, 158, 0.2);
 }
 :root[data-theme="light"] .turnpill.own:before {
-  background: #1ea86e;
-  box-shadow: 0 0 0 4px rgba(30, 168, 110, 0.25);
+  background: #16a34a;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.22);
 }
 :root[data-theme="light"] .helpveil {
-  background: rgba(16, 22, 38, 0.55);
+  background: rgba(28, 25, 23, 0.48);
   backdrop-filter: blur(6px);
 }
 :root[data-theme="light"] .helpdialog {
-  background: linear-gradient(145deg, #ffffff, #f3f6fc);
-  border-color: #c8d2e4;
-  color: #171d2e;
+  background: #ffffff;
+  border-color: #ded8cc;
+  color: #1c1917;
 }
 :root[data-theme="light"] .helpdialog p {
-  color: #3c475e;
+  color: #44403c;
 }
 :root[data-theme="light"] .helpclose {
-  background: #eef2f9;
-  border-color: #cbd5e6;
-  color: #171d2e;
+  background: #efece4;
+  border-color: #d8d2c6;
+  color: #1c1917;
 }
 :root[data-theme="light"] .rankrow {
-  background: #f5f7fc;
-  border-color: #dce3f0;
+  background: #faf9f6;
+  border-color: #e4dfd5;
 }
 :root[data-theme="light"] .rankrow small {
-  color: #5a657d;
+  color: #686259;
 }
 :root[data-theme="light"] .rankrow b {
-  color: #c48000;
+  color: #d97706;
 }
 :root[data-theme="light"] .cardchoices .mini.selected {
-  background: #ffcf5c;
-  color: #262030;
-  border-color: #e09a12;
+  background: #ffd44d;
+  color: #1c1917;
+  border-color: #c98806;
 }
 :root[data-theme="light"] .decision {
-  background: #fff2f4;
-  border-color: #f0a8b4;
+  background: #fef2f2;
+  border-color: #fecaca;
 }
 :root[data-theme="light"] .decision h3 {
-  color: #a61d34;
+  color: #b91c1c;
 }
 :root[data-theme="light"] .decision p {
-  color: #54323b;
+  color: #57363a;
 }
 :root[data-theme="light"] .footnote {
-  color: #6a748c;
+  color: #78716c;
 }
-</style></head><body><div class="wrap"><header><div class="logo">UNO<span>PARTY</span></div><div class="row"><span id="status" class="tag"></span><button class="helpbtn" onclick="openHelp('basic')" aria-label="Panduan permainan">?</button><button class="mini" id="themeBtn" onclick="toggleTheme()" title="Tema tampilan">☀ Terang</button><button class="mini" id="sound" onclick="toggleSound()" title="Suara">♪ Aktif</button></div></header><main id="app"><section class="panel stack" style="max-width:500px;margin:28px auto"><h2>UNO Party</h2><p class="muted">Memuat permainan…</p><noscript><p>Permainan tidak dapat dibuka. Coba gunakan Chrome dengan JavaScript aktif.</p></noscript></section></main><div class="footnote">UNO PARTY · Game buatan penggemar · Tidak berafiliasi dengan Mattel</div></div><div id="overlay"></div><div id="helpOverlay"></div><div id="customOverlay"></div><div id="toast" class="toast hidden" role="status"></div>
+</style></head><body><div class="wrap"><header><div class="logo">UNO<span>PARTY</span></div><div class="row"><span id="status" class="tag"></span><button class="helpbtn" onclick="openHelp('basic')" aria-label="Panduan permainan">?</button><button class="mini" id="themeBtn" onclick="toggleTheme()" title="Tema tampilan">☀ Terang</button><button class="mini" id="sound" onclick="toggleSound()" title="Suara">♪ Aktif</button></div></header><main id="app"><section class="panel stack" style="max-width:500px;margin:28px auto"><h2>UNO Party</h2><p class="muted">Memuat permainan…</p><noscript><p>Gagal memuat permainan. Pastikan JavaScript aktif di browsermu.</p></noscript></section></main><div class="footnote">UNO PARTY · Game buatan penggemar · Tidak berafiliasi dengan Mattel</div></div><div id="overlay"></div><div id="helpOverlay"></div><div id="customOverlay"></div><div id="toast" class="toast hidden" role="status"></div>
 <script>
 window.addEventListener('error',function(e){var a=document.getElementById('app');if(a && !window.unoStarted){a.textContent='Permainan tidak dapat dibuka. Coba buka ulang di Chrome.';}});
 </script><script>
@@ -575,14 +592,14 @@ function deckCopies(n,cards){return Math.max(n>10?2:1,Math.ceil((n*cards+40)/108
 function start(s){if(s.players.length<2||s.players.length>MAX_PLAYERS)return 'Jumlah pemain harus 2–15 orang.';s.phase='game';s.round++;s.events=[];s.draw=deck(deckCopies(s.players.length,s.rules.cards));s.discard=[];s.turn=0;s.dir=1;s.debt=0;s.debtType=null;s.drawn=null;s.called=null;s.catchable=null;s.pending=null;s.winner=null;s.ranks=[];s.log=[];for(const p of s.players){p.rank=0;p.hand=[];take(s,p,s.rules.cards,"deal")}let c=s.draw.findIndex(x=>x.c!=='wild'&&/^\d$/.test(x.v));s.discard.push(s.draw.splice(c,1)[0]);s.color=topCard(s).c;log(s,'Ronde dimulai! '+s.players[0].name+' bermain dulu.');return null}
 function clearCatch(s){s.catchable=null}
 function settleWin(s){if(s.phase!=='game')return;const p=s.players.find(x=>!x.rank&&x.hand.length===0);if(p)finish(s,p.id)}
-function action(s,id,a){const p=s.players.find(x=>x.id===id);if(!p||p.rank||s.phase!=='game'||!a||typeof a.type!=='string')return 'Aksi tidak tersedia.';const turn=s.players[s.turn],own=turn.id===id;
-if(a.type==='uno'){if(p.hand.length===1&&s.catchable===id){s.catchable=null;log(s,p.name+' berteriak UNO!');event(s,{kind:'uno',actor:id});return null}if(own&&!s.pending&&p.hand.length===2){s.called=id;log(s,p.name+' siap UNO!');event(s,{kind:'uno',actor:id});return null}return 'UNO bisa dipanggil saat kartu tersisa 2 sebelum bermain atau tepat setelah tersisa 1.'}
+function action(s,id,a){const p=s.players.find(x=>x.id===id);if(!p||p.rank||s.phase!=='game'||!a||typeof a.type!=='string')return 'Langkah ini belum bisa dilakukan.';const turn=s.players[s.turn],own=turn.id===id;
+if(a.type==='uno'){if(p.hand.length===1&&s.catchable===id){s.catchable=null;log(s,p.name+' berteriak UNO!');event(s,{kind:'uno',actor:id});return null}if(own&&!s.pending&&p.hand.length===2){s.called=id;log(s,p.name+' siap UNO!');event(s,{kind:'uno',actor:id});return null}return 'Tekan UNO saat kartu tersisa 2 (sebelum jalan) atau tepat saat tersisa 1.'}
 if(a.type==='catch'){let target=s.players.find(x=>x.id===s.catchable);if(!s.rules.unoPenalty||!target||target.id===id||target.hand.length!==1)return 'Tidak ada UNO yang bisa ditangkap.';event(s,{kind:'catch',actor:id,target:target.id});let n=take(s,target,2,'uno').length;s.catchable=null;log(s,p.name+' menangkap '+target.name+'! +'+n+' kartu.');return null}
 if(!own)return 'Belum giliranmu.';
 if(s.pending){let q=s.pending;if(q.kind==='challenge'&&(a.type==='challenge'||a.type==='accept')){const offender=s.players.find(x=>x.id===q.offender);s.pending=null;clearCatch(s);if(a.type==='challenge'&&q.illegal){event(s,{kind:'challenge',actor:id,target:offender.id,success:true});take(s,offender,4,'challenge');log(s,p.name+' berhasil menantang! '+offender.name+' mengambil 4 kartu.');s.drawn=null;s.called=null;settleWin(s);return null}let count=a.type==='challenge'?6:4;event(s,{kind:a.type==='challenge'?'challenge':'accept',actor:id,target:offender.id,success:false});take(s,p,count,'penalty');log(s,p.name+(a.type==='challenge'?' gagal menantang':' menerima Wild +4')+' dan mengambil '+count+' kartu.');advance(s);settleWin(s);return null}if(q.kind==='swap'&&a.type==='swap'){let t=s.players.find(x=>x.id===a.target&&x.id!==id&&!x.rank);if(!t)return 'Pilih pemain lain.';[p.hand,t.hand]=[t.hand,p.hand];event(s,{kind:'swap',actor:id,target:t.id,remaining:p.hand.length,targetRemaining:t.hand.length,transfers:[{from:id,to:t.id,count:t.hand.length},{from:t.id,to:id,count:p.hand.length}],hands:{[id]:p.hand.slice(),[t.id]:t.hand.slice()}});s.pending=null;s.catchable=null;log(s,p.name+' bertukar kartu dengan '+t.name+'.');advance(s);settleWin(s);return null}return 'Selesaikan pilihan terlebih dahulu.'}
-if(a.type==='pass'){if(s.drawn===null)return 'Ambil kartu terlebih dahulu.';if(s.rules.forcePlay)return 'Kartu yang dapat dimainkan wajib dimainkan.';clearCatch(s);log(s,p.name+' melewati giliran.');event(s,{kind:'pass',actor:id});advance(s);return null}
+if(a.type==='pass'){if(s.drawn===null)return 'Ambil kartu terlebih dahulu.';if(s.rules.forcePlay)return 'Kartu yang cocok wajib langsung dimainkan!';clearCatch(s);log(s,p.name+' melewati giliran.');event(s,{kind:'pass',actor:id});advance(s);return null}
 if(a.type==='draw'){if(s.drawn!==null)return 'Mainkan kartu baru atau lewati giliran.';clearCatch(s);if(s.debt){let count=take(s,p,s.debt,"penalty").length;log(s,p.name+' mengambil '+count+' kartu penalti.');s.debt=0;s.debtType=null;advance(s);return null}let n=0,last=null,got=[];do{last=take(s,p,1,"deal")[0];if(!last)break;n++;got.push(last);if(legal(s,p,last))break}while(s.rules.drawUntil);if(got.length)event(s,{kind:"draw",actor:id,cards:got,count:got.length,reason:"draw",remaining:p.hand.length,deck:s.draw.length,playable:legal(s,p,last)});else event(s,{kind:"pass",actor:id});log(s,p.name+' mengambil '+n+' kartu.');if(last&&legal(s,p,last)){s.drawn=last.id;return null}advance(s);return null}
-if(a.type!=='play')return 'Aksi tidak dikenal.';const c=p.hand.find(x=>x.id===a.card);if(!c||!legal(s,p,c))return 'Kartu ini tidak bisa dimainkan.';if(c.c==='wild'&&!COLORS.includes(a.color))return 'Pilih warna.';const previousColor=s.color, debtBefore=s.debt;const illegal4=c.v==='+4'&&p.hand.some(x=>x.c===s.color);if(c.v==='+4'&&!s.rules.challenge&&!s.rules.stack&&illegal4)return 'Wild +4 hanya boleh jika tidak memiliki kartu berwarna aktif.';clearCatch(s);p.hand=p.hand.filter(x=>x.id!==c.id);s.discard.push(c);s.color=c.c==='wild'?a.color:c.c;event(s,{kind:'play',actor:id,card:c,color:s.color,previousColor,remaining:p.hand.length,debtBefore,debtAfter:(c.v==='+2'||c.v==='+4')?debtBefore+(c.v==='+2'?2:4):0,stacking:s.rules.stack,target:s.players[next(s)].id});log(s,p.name+' memainkan '+cardName(c)+(c.c==='wild'?' → '+CL[s.color]:''));if(p.hand.length===1&&s.rules.unoPenalty&&s.called!==id)s.catchable=id;s.called=null;s.drawn=null;
+if(a.type!=='play')return 'Aksi tidak dikenal.';const c=p.hand.find(x=>x.id===a.card);if(!c||!legal(s,p,c))return 'Kartu ini tidak bisa dimainkan.';if(c.c==='wild'&&!COLORS.includes(a.color))return 'Pilih warna.';const previousColor=s.color, debtBefore=s.debt;const illegal4=c.v==='+4'&&p.hand.some(x=>x.c===s.color);if(c.v==='+4'&&!s.rules.challenge&&!s.rules.stack&&illegal4)return 'Wild +4 hanya boleh dimainkan jika tidak ada kartu warna aktif di tangan.';clearCatch(s);p.hand=p.hand.filter(x=>x.id!==c.id);s.discard.push(c);s.color=c.c==='wild'?a.color:c.c;event(s,{kind:'play',actor:id,card:c,color:s.color,previousColor,remaining:p.hand.length,debtBefore,debtAfter:(c.v==='+2'||c.v==='+4')?debtBefore+(c.v==='+2'?2:4):0,stacking:s.rules.stack,target:s.players[next(s)].id});log(s,p.name+' memainkan '+cardName(c)+(c.c==='wild'?' → '+CL[s.color]:''));if(p.hand.length===1&&s.rules.unoPenalty&&s.called!==id)s.catchable=id;s.called=null;s.drawn=null;
 if(c.v==='+4'&&s.rules.challenge&&!s.rules.stack){s.pending={kind:'challenge',offender:id,illegal:illegal4};advance(s);return null}
 const out=p.hand.length===0;const done=()=>{if(out)finish(s,id);return null};
 if(c.v==='+2'||c.v==='+4'){let n=c.v==='+2'?2:4;if(s.rules.stack){s.debt+=n;s.debtType=c.v;advance(s)}else{let t=s.players[next(s)];take(s,t,n,'penalty');event(s,{kind:'skip',actor:t.id});log(s,t.name+' mengambil '+n+' kartu dan dilewati.');advance(s,2)}return done()}
@@ -611,20 +628,20 @@ window.addEventListener('beforeunload',e=>{if(mode!=='home'&&view?.phase!=='end'
 function scheduleBot(){clearTimeout(botTimer);if(!state||state.phase!=='game'||mode==='guest')return;let p=state.players[state.turn];if(!p.bot)return;botTimer=setTimeout(()=>{if(!state||state.phase!=='game'||state.players[state.turn].id!==p.id)return;if(animating){scheduleBot();return}if(state.catchable&&state.catchable!==p.id&&Math.random()<.65)action(state,p.id,{type:'catch'});let err=action(state,p.id,botAction(state,p));if(err){toast(err);return}sync()},950+Math.random()*550)}
 function secretToken(len=16){let b=new Uint8Array(len);(window.crypto||crypto).getRandomValues(b);return Array.from(b,x=>x.toString(16).padStart(2,'0')).join('')}
 function fbClean(v){return JSON.parse(JSON.stringify(v))}
-function sync(){if(!state)return;state.rev++;view=projection(state,'host');myId='host';if(mode==='host'){saveHostSession();try{let db=getDb();if(db&&room){let updates={},now=Date.now();updates['meta']={phase:state.phase,updatedAt:now};if(!sync.lastIdx||now-sync.lastIdx>60000){sync.lastIdx=now;db.ref('roomIndex/'+room).set(now).catch(()=>{})}for(const p of state.players){if(!p.bot||p.connected){let key=p.id==='host'?'host':p.token;if(!key)continue;let proj=projection(state,p.id);if(proj.events?.length>20)proj.events=proj.events.slice(-20);updates['views/'+key]=fbClean(proj)}}db.ref('rooms/'+room).update(updates).catch(e=>{console.error('Firebase sync error:',e);if(e?.code==='PERMISSION_DENIED')toast('Akses ditolak. Pastikan akun Pembuat Ruang sudah masuk.');})}}catch(e){console.error('Sync prepare error:',e)}}render();scheduleBot()}
-function dispatch(a){if(animating||guestWaiting)return;if(mode==='guest'){let db=getDb();if(db&&room&&myId){guestWaiting=true;db.ref('rooms/'+room+'/inbox').push({type:'action',playerId:myId,token:roomToken,action:a,ts:Date.now()}).catch(()=>{guestWaiting=false;toast('Gagal mengirim aksi.');});clearTimeout(guestTimer);guestTimer=setTimeout(()=>{guestWaiting=false;toast('Pembuat ruang belum merespons. Coba lagi.');},5500)}else toast('Koneksi ke ruang terputus.');return}if(!state)return;let err=action(state,myId,a);if(err)toast(err);else{beep(a.type==='play'?420:280);sync()}}
+function sync(){if(!state)return;state.rev++;view=projection(state,'host');myId='host';if(mode==='host'){saveHostSession();try{let db=getDb();if(db&&room){let updates={},now=Date.now();updates['meta']={phase:state.phase,updatedAt:now};if(!sync.lastIdx||now-sync.lastIdx>60000){sync.lastIdx=now;db.ref('roomIndex/'+room).set(now).catch(()=>{})}for(const p of state.players){if(!p.bot||p.connected){let key=p.id==='host'?'host':p.token;if(!key)continue;let proj=projection(state,p.id);if(proj.events?.length>20)proj.events=proj.events.slice(-20);updates['views/'+key]=fbClean(proj)}}db.ref('rooms/'+room).update(updates).catch(e=>{console.error('Firebase sync error:',e);if(e?.code==='PERMISSION_DENIED')toast('Akses ditolak. Pastikan kamu masuk dengan akun Host yang benar.');})}}catch(e){console.error('Sync prepare error:',e)}}render();scheduleBot()}
+function dispatch(a){if(animating||guestWaiting)return;if(mode==='guest'){let db=getDb();if(db&&room&&myId){guestWaiting=true;db.ref('rooms/'+room+'/inbox').push({type:'action',playerId:myId,token:roomToken,action:a,ts:Date.now()}).catch(()=>{guestWaiting=false;toast('Langkah gagal terkirim. Coba lagi.');});clearTimeout(guestTimer);guestTimer=setTimeout(()=>{guestWaiting=false;toast('Koneksi melambat, langkah belum sampai. Coba lagi.');},5500)}else toast('Koneksi ke meja terputus.');return}if(!state)return;let err=action(state,myId,a);if(err)toast(err);else{beep(a.type==='play'?420:280);sync()}}
 function nameInput(){return $('name')?.value.trim().slice(0,20)||''}
-function requireName(){let el=$('name'),v=nameInput();if(!v){if(el){el.classList.add('invalid');el.focus()}let err=$('nameErr');if(err)err.textContent='Isi namamu dulu sebelum mulai bermain.';toast('Masukkan namamu terlebih dahulu!');return null}if(el)el.classList.remove('invalid');let err=$('nameErr');if(err)err.textContent='';return v}
+function requireName(){let el=$('name'),v=nameInput();if(!v){if(el){el.classList.add('invalid');el.focus()}let err=$('nameErr');if(err)err.textContent='Isi namamu dulu ya sebelum mulai!';toast('Isi namamu dulu sebelum bermain!');return null}if(el)el.classList.remove('invalid');let err=$('nameErr');if(err)err.textContent='';return v}
 function closeNetwork(){networkGeneration++;clearTimeout(joinTimer);clearTimeout(botTimer);for(const t of graceTimers.values())clearTimeout(t);graceTimers.clear();clearFbListeners();releaseWakeLock()}
 function home(confirmFirst=false){closeHelp();if(confirmFirst&&mode!=='home'){openDialog('Keluar dari permainan?',view?.phase==='game'?'Kamu akan meninggalkan permainan yang sedang berlangsung.':'Kamu akan kembali ke menu utama.','Keluar',()=>home(false),true);return}closeDialog();let db=getDb();if(mode==='guest'&&db&&room&&myId){try{db.ref('rooms/'+room+'/inbox').push({type:'leave',playerId:myId,token:roomToken,ts:Date.now()});if(roomToken)db.ref('rooms/'+room+'/presence/'+roomToken).set(false)}catch{}}if(mode==='host'){if(db&&room)try{db.ref('rooms/'+room).remove();db.ref('roomIndex/'+room).remove()}catch{}clearHostSession()}clearGuestSession();mode='home';cancelVisual();closeNetwork();state=null;view=null;localShown=null;room='';roomToken='';modal('');render()}
 function setupLocal(){let name=requireName();if(!name)return;mode='local';state=newState(player('host',name));state.players.push(player('p2','Bot Luna',true),player('p3','Bot Nova',true));localShown='host';myId='host';sync()}
-function initHostFb(gen,fresh=false){let db=getDb();if(!db){toast('Layanan online belum siap. Periksa internet lalu coba lagi.');$('status').textContent='KONEKSI GAGAL';return}$('status').textContent='MENGHUBUNGKAN…';acquireWakeLock();let roomRef=db.ref('rooms/'+room);const attachHost=()=>{if(gen!==networkGeneration)return;listenFb(roomRef.child('inbox'),'child_added',snap=>{if(gen!==networkGeneration)return;let m=snap.val();snap.ref.remove().catch(()=>{});if(!m||typeof m!=='object')return;if(m.type==='hello'){let tok=typeof m.token==='string'&&/^[a-f0-9]{24,64}$/.test(m.token)?m.token:secretToken(16);let existing=state.players.find(p=>p.token&&p.token===tok);if(existing){let gt=graceTimers.get(existing.id);if(gt){clearTimeout(gt);graceTimers.delete(existing.id)}existing.connected=true;existing.bot=false;log(state,existing.name+' terhubung kembali.');if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'ok',playerId:existing.id,token:existing.token});sync();return}if(state.phase!=='lobby'||state.players.length>=MAX_PLAYERS){if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'reject',message:'Ruang penuh atau permainan sudah dimulai.'});return}let pid='p'+secretToken(6);let np=player(pid,m.name||'Tamu');np.token=tok;state.players.push(np);if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'ok',playerId:pid,token:tok});sync()}else if(m.type==='leave'){let p=state.players.find(x=>x.id===m.playerId&&x.token&&x.token===m.token);if(!p)return;if(state.phase==='lobby'){state.players=state.players.filter(x=>x.id!==p.id);roomRef.child('views/'+p.token).remove().catch(()=>{})}else{p.bot=true;p.connected=false;log(state,p.name+' keluar; digantikan bot.')}sync()}else if(m.type==='action'){let p=state.players.find(x=>x.id===m.playerId&&x.token&&x.token===m.token);if(!p){if(m.token)roomRef.child('errors/'+m.token).set({message:'Sesi tidak valid.',ts:Date.now()});return}let e=action(state,p.id,m.action);if(e)roomRef.child('errors/'+p.token).set({message:e,ts:Date.now()});else sync()}});listenFb(roomRef.child('presence'),'child_changed',snap=>{if(gen!==networkGeneration||!state)return;let tok=snap.key,online=snap.val()===true;let p=state.players.find(x=>x.token===tok);if(!p||p.id==='host')return;if(online){let gt=graceTimers.get(p.id);if(gt){clearTimeout(gt);graceTimers.delete(p.id)}if(!p.connected){p.connected=true;p.bot=false;sync()}return}if(state.phase==='lobby'){p.connected=false;sync();return}p.connected=false;sync();if(!graceTimers.has(p.id)){let gt=setTimeout(()=>{graceTimers.delete(p.id);if(gen!==networkGeneration||!state)return;if(!p.connected&&!p.bot){p.bot=true;log(state,p.name+' terputus; digantikan bot sementara.');sync()}},15000);graceTimers.set(p.id,gt)}});roomRef.child('meta').set({phase:state.phase,updatedAt:Date.now()}).then(()=>{if(gen!==networkGeneration)return;$('status').textContent='RUANG SIAP';toast('Ruang siap dibagikan.')}).catch(e=>{console.error('Firebase host error:',e);if(gen===networkGeneration){$('status').textContent='KONEKSI GAGAL';toast(e?.code==='PERMISSION_DENIED'?'Akses ditolak. Pastikan akun Pembuat Ruang sudah masuk dan memiliki izin.':'Gagal membuat ruang. Coba lagi.')}})};if(fresh)roomRef.child('inbox').remove().then(attachHost,attachHost);else attachHost()}
+function initHostFb(gen,fresh=false){let db=getDb();if(!db){toast('Tidak bisa terhubung. Periksa koneksi internetmu lalu coba lagi.');$('status').textContent='TERPUTUS';return}$('status').textContent='MENYAMBUNG…';acquireWakeLock();let roomRef=db.ref('rooms/'+room);const attachHost=()=>{if(gen!==networkGeneration)return;listenFb(roomRef.child('inbox'),'child_added',snap=>{if(gen!==networkGeneration)return;let m=snap.val();snap.ref.remove().catch(()=>{});if(!m||typeof m!=='object')return;if(m.type==='hello'){let tok=typeof m.token==='string'&&/^[a-f0-9]{24,64}$/.test(m.token)?m.token:secretToken(16);let existing=state.players.find(p=>p.token&&p.token===tok);if(existing){let gt=graceTimers.get(existing.id);if(gt){clearTimeout(gt);graceTimers.delete(existing.id)}existing.connected=true;existing.bot=false;log(state,existing.name+' terhubung kembali.');if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'ok',playerId:existing.id,token:existing.token});sync();return}if(state.phase!=='lobby'||state.players.length>=MAX_PLAYERS){if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'reject',message:'Meja sudah penuh atau ronde sedang berjalan.'});return}let pid='p'+secretToken(6);let np=player(pid,m.name||'Tamu');np.token=tok;state.players.push(np);if(m.replyId)roomRef.child('joinReplies/'+m.replyId).set({status:'ok',playerId:pid,token:tok});sync()}else if(m.type==='leave'){let p=state.players.find(x=>x.id===m.playerId&&x.token&&x.token===m.token);if(!p)return;if(state.phase==='lobby'){state.players=state.players.filter(x=>x.id!==p.id);roomRef.child('views/'+p.token).remove().catch(()=>{})}else{p.bot=true;p.connected=false;log(state,p.name+' keluar; digantikan bot.')}sync()}else if(m.type==='action'){let p=state.players.find(x=>x.id===m.playerId&&x.token&&x.token===m.token);if(!p){if(m.token)roomRef.child('errors/'+m.token).set({message:'Sesi permainan berakhir. Silakan masuk kembali.',ts:Date.now()});return}let e=action(state,p.id,m.action);if(e)roomRef.child('errors/'+p.token).set({message:e,ts:Date.now()});else sync()}});listenFb(roomRef.child('presence'),'child_changed',snap=>{if(gen!==networkGeneration||!state)return;let tok=snap.key,online=snap.val()===true;let p=state.players.find(x=>x.token===tok);if(!p||p.id==='host')return;if(online){let gt=graceTimers.get(p.id);if(gt){clearTimeout(gt);graceTimers.delete(p.id)}if(!p.connected){p.connected=true;p.bot=false;sync()}return}if(state.phase==='lobby'){p.connected=false;sync();return}p.connected=false;sync();if(!graceTimers.has(p.id)){let gt=setTimeout(()=>{graceTimers.delete(p.id);if(gen!==networkGeneration||!state)return;if(!p.connected&&!p.bot){p.bot=true;log(state,p.name+' terputus; digantikan bot sementara.');sync()}},15000);graceTimers.set(p.id,gt)}});roomRef.child('meta').set({phase:state.phase,updatedAt:Date.now()}).then(()=>{if(gen!==networkGeneration)return;$('status').textContent='MEJA SIAP';toast('Meja siap! Bagikan kodenya ke temanmu.')}).catch(e=>{console.error('Firebase host error:',e);if(gen===networkGeneration){$('status').textContent='TERPUTUS';toast(e?.code==='PERMISSION_DENIED'?'Akses ditolak. Pastikan kamu masuk dengan akun Host yang benar.':'Belum bisa membuka meja. Coba lagi.')}})};if(fresh)roomRef.child('inbox').remove().then(attachHost,attachHost);else attachHost()}
 function startHostRoom(){let name=requireName();if(!name)return;cleanupOldRooms();closeNetwork();mode='host';state=newState(player('host',name));myId='host';room=Array.from({length:6},()=> 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)]).join('');let gen=++networkGeneration;sync();initHostFb(gen,true)}
-function openHostLogin(){let savedEmail='';try{savedEmail=localStorage.getItem('uno_host_email')||''}catch{}$('customOverlay').innerHTML=`<div class="helpveil" onclick="if(event.target===this)closeDialog()"><form class="panel stack dialog customdialog" role="dialog" aria-modal="true" style="text-align:left" onsubmit="event.preventDefault();submitHostLogin()"><h2>Login Pembuat Ruang</h2><p class="muted">Khusus akun Pembuat Ruang. Teman lain bisa langsung gabung tanpa login.</p><div class="stack" style="gap:10px"><input id="hostEmail" type="email" autocomplete="email" value="${esc(savedEmail)}" placeholder="Email akun Host"><input id="hostPass" type="password" autocomplete="current-password" placeholder="Kata sandi"></div><div id="hostLoginErr" class="error"></div><div class="row actionrow"><button type="button" class="btn ghost" onclick="closeDialog()">Batal</button><button type="submit" class="btn primary" id="hostLoginBtn">Masuk & Buat Ruang</button></div></form></div>`;setTimeout(()=>($(savedEmail?'hostPass':'hostEmail'))?.focus(),40)}
-async function submitHostLogin(){let fb=getFb();if(!fb){toast('Layanan online belum siap.');return}let email=($('hostEmail')?.value||'').trim(),pass=$('hostPass')?.value||'',errEl=$('hostLoginErr'),btn=$('hostLoginBtn');if(!email||!pass){if(errEl)errEl.textContent='Masukkan email dan password.';return}if(btn)btn.disabled=true;if(errEl)errEl.textContent='';try{await fb.auth.signInWithEmailAndPassword(email,pass);try{localStorage.setItem('uno_host_email',email)}catch{}closeDialog();startHostRoom()}catch(e){console.error('Login error:',e);if(errEl)errEl.textContent=e.code==='auth/wrong-password'||e.code==='auth/invalid-credential'||e.code==='auth/user-not-found'?'Email atau password salah.':(e.message||'Gagal login.');if(btn)btn.disabled=false}}
-function setupHost(){if(!requireName())return;let fb=getFb();if(!fb){toast('Sedang menyiapkan koneksi online, tunggu sebentar lalu coba lagi.');return}if(fb.auth.currentUser){startHostRoom();return}openHostLogin()}
-function startGuestListeners(code,pid,token,name,gen){let db=getDb();if(!db||gen!==networkGeneration)return;let roomRef=db.ref('rooms/'+code);myId=pid;roomToken=token;saveGuestSession(code,token,name,pid);let lastErrTs=Date.now()-1000;let presRef=roomRef.child('presence/'+token);presRef.set(true);presRef.onDisconnect().set(false);listenFb(roomRef.child('views/'+token),'value',snap=>{if(gen!==networkGeneration)return;let raw=snap.val();if(!raw){if(view){clearGuestSession();home();toast('Kamu dikeluarkan dari ruang.')}return}let v={...raw,players:raw.players||[],hand:raw.hand||[],playable:raw.playable||[],ranks:raw.ranks||[],log:raw.log||[],events:raw.events||[]};clearTimeout(joinTimer);guestWaiting=false;clearTimeout(guestTimer);view=v;$('status').textContent='MABAR';render()});listenFb(roomRef.child('errors/'+token),'value',snap=>{if(gen!==networkGeneration)return;let er=snap.val();if(!er||!er.ts||er.ts<=lastErrTs)return;lastErrTs=er.ts;guestWaiting=false;clearTimeout(guestTimer);toast(er.message||'Terjadi kesalahan.')});listenFb(roomRef.child('meta'),'value',snap=>{if(gen!==networkGeneration)return;if(!snap.exists()&&view){clearGuestSession();home();toast('Pembuat ruang menutup permainan.')}})}
-function joinRoom(overrideCode,overrideName,overrideToken,overridePid){let name=overrideName||requireName();if(!name)return;let code=(overrideCode||$('joincode')?.value||'').trim().toUpperCase();if(!/^[A-Z2-9]{6}$/.test(code)){toast('Masukkan kode ruang 6 karakter.');return}let db=getDb();if(!db){toast('Belum bisa terhubung ke layanan online. Periksa internet lalu muat ulang.');return}closeNetwork();mode='guest';room=code;view=null;let savedToken=overrideToken||null,savedPid=overridePid||null;if(!savedToken){try{let saved=JSON.parse(sessionStorage.getItem('uno_guest_session')||'null');if(saved?.room===code)savedToken=saved.token;savedPid=saved?.pid}catch{}}if(!savedToken||!/^[a-f0-9]{24,64}$/.test(savedToken))savedToken=secretToken(16);roomToken=savedToken;let gen=++networkGeneration;render();acquireWakeLock();let roomRef=db.ref('rooms/'+code);roomRef.child('meta').once('value').then(metaSnap=>{if(gen!==networkGeneration)return;if(!metaSnap.exists()){clearGuestSession();home();toast('Ruang tidak ditemukan.');return}let replyId='r'+secretToken(8);let replyRef=roomRef.child('joinReplies/'+replyId);listenFb(replyRef,'value',snap=>{if(gen!==networkGeneration)return;let res=snap.val();if(!res)return;replyRef.off();replyRef.remove().catch(()=>{});if(res.status==='reject'){clearGuestSession();home();toast(res.message||'Tidak dapat bergabung ke ruang.');return}if(res.status==='ok'){startGuestListeners(code,res.playerId,res.token,name,gen)}});roomRef.child('inbox').push({type:'hello',name,token:savedToken,replyId,ts:Date.now()})}).catch(()=>{if(gen===networkGeneration){home();toast('Gagal menghubungi layanan online. Coba lagi.')}});joinTimer=setTimeout(()=>{if(gen===networkGeneration&&!view){clearGuestSession();home();toast('Pembuat ruang tidak merespons. Pastikan pembuat ruang masih aktif.')}},15000)}
+function openHostLogin(){let savedEmail='';try{savedEmail=localStorage.getItem('uno_host_email')||''}catch{}$('customOverlay').innerHTML=`<div class="helpveil" onclick="if(event.target===this)closeDialog()"><form class="panel stack dialog customdialog" role="dialog" aria-modal="true" style="text-align:left" onsubmit="event.preventDefault();submitHostLogin()"><h2>Masuk sebagai Host</h2><p class="muted">Khusus pemilik meja untuk membuka ruang baru. Temanmu cukup masukkan kode ruang tanpa perlu akun.</p><div class="stack" style="gap:10px"><input id="hostEmail" type="email" autocomplete="email" value="${esc(savedEmail)}" placeholder="Alamat email"><input id="hostPass" type="password" autocomplete="current-password" placeholder="Kata sandi"></div><div id="hostLoginErr" class="error"></div><div class="row actionrow"><button type="button" class="btn ghost" onclick="closeDialog()">Batal</button><button type="submit" class="btn primary" id="hostLoginBtn">Masuk & Buka Ruang</button></div></form></div>`;setTimeout(()=>($(savedEmail?'hostPass':'hostEmail'))?.focus(),40)}
+async function submitHostLogin(){let fb=getFb();if(!fb){toast('Koneksi sedang disiapkan, coba sebentar lagi.');return}let email=($('hostEmail')?.value||'').trim(),pass=$('hostPass')?.value||'',errEl=$('hostLoginErr'),btn=$('hostLoginBtn');if(!email||!pass){if(errEl)errEl.textContent='Masukkan email dan kata sandi terlebih dahulu.';return}if(btn)btn.disabled=true;if(errEl)errEl.textContent='';try{await fb.auth.signInWithEmailAndPassword(email,pass);try{localStorage.setItem('uno_host_email',email)}catch{}closeDialog();startHostRoom()}catch(e){console.error('Login error:',e);if(errEl)errEl.textContent=e.code==='auth/wrong-password'||e.code==='auth/invalid-credential'||e.code==='auth/user-not-found'?'Email atau kata sandi tidak sesuai.':(e.message||'Tidak dapat masuk saat ini. Periksa koneksimu.');if(btn)btn.disabled=false}}
+function setupHost(){if(!requireName())return;let fb=getFb();if(!fb){toast('Koneksi sedang disiapkan, tunggu sebentar lalu coba lagi.');return}if(fb.auth.currentUser){startHostRoom();return}openHostLogin()}
+function startGuestListeners(code,pid,token,name,gen){let db=getDb();if(!db||gen!==networkGeneration)return;let roomRef=db.ref('rooms/'+code);myId=pid;roomToken=token;saveGuestSession(code,token,name,pid);let lastErrTs=Date.now()-1000;let presRef=roomRef.child('presence/'+token);presRef.set(true);presRef.onDisconnect().set(false);listenFb(roomRef.child('views/'+token),'value',snap=>{if(gen!==networkGeneration)return;let raw=snap.val();if(!raw){if(view){clearGuestSession();home();toast('Kamu dikeluarkan dari meja oleh Host.')}return}let v={...raw,players:raw.players||[],hand:raw.hand||[],playable:raw.playable||[],ranks:raw.ranks||[],log:raw.log||[],events:raw.events||[]};clearTimeout(joinTimer);guestWaiting=false;clearTimeout(guestTimer);view=v;$('status').textContent='BERMAIN';render()});listenFb(roomRef.child('errors/'+token),'value',snap=>{if(gen!==networkGeneration)return;let er=snap.val();if(!er||!er.ts||er.ts<=lastErrTs)return;lastErrTs=er.ts;guestWaiting=false;clearTimeout(guestTimer);toast(er.message||'Langkah tidak dapat diproses.')});listenFb(roomRef.child('meta'),'value',snap=>{if(gen!==networkGeneration)return;if(!snap.exists()&&view){clearGuestSession();home();toast('Permainan ditutup oleh Host.')}})}
+function joinRoom(overrideCode,overrideName,overrideToken,overridePid){let name=overrideName||requireName();if(!name)return;let code=(overrideCode||$('joincode')?.value||'').trim().toUpperCase();if(!/^[A-Z2-9]{6}$/.test(code)){toast('Masukkan kode ruang 6 huruf/angka.');return}let db=getDb();if(!db){toast('Tidak bisa terhubung. Periksa koneksi internetmu lalu coba lagi.');return}closeNetwork();mode='guest';room=code;view=null;let savedToken=overrideToken||null,savedPid=overridePid||null;if(!savedToken){try{let saved=JSON.parse(sessionStorage.getItem('uno_guest_session')||'null');if(saved?.room===code)savedToken=saved.token;savedPid=saved?.pid}catch{}}if(!savedToken||!/^[a-f0-9]{24,64}$/.test(savedToken))savedToken=secretToken(16);roomToken=savedToken;let gen=++networkGeneration;render();acquireWakeLock();let roomRef=db.ref('rooms/'+code);roomRef.child('meta').once('value').then(metaSnap=>{if(gen!==networkGeneration)return;if(!metaSnap.exists()){clearGuestSession();home();toast('Meja tidak ditemukan. Cek lagi kodenya.');return}let replyId='r'+secretToken(8);let replyRef=roomRef.child('joinReplies/'+replyId);listenFb(replyRef,'value',snap=>{if(gen!==networkGeneration)return;let res=snap.val();if(!res)return;replyRef.off();replyRef.remove().catch(()=>{});if(res.status==='reject'){clearGuestSession();home();toast(res.message||'Gagal masuk ke meja.');return}if(res.status==='ok'){startGuestListeners(code,res.playerId,res.token,name,gen)}});roomRef.child('inbox').push({type:'hello',name,token:savedToken,replyId,ts:Date.now()})}).catch(()=>{if(gen===networkGeneration){home();toast('Gagal menyambung ke meja. Coba lagi.')}});joinTimer=setTimeout(()=>{if(gen===networkGeneration&&!view){clearGuestSession();home();toast('Host tidak merespons. Pastikan Host masih membuka permainan.')}},15000)}
 function addPlayer(bot){if(!bot||!state||state.phase!=='lobby'||state.players.length>=MAX_PLAYERS)return;appendPlayer(bot);sync()}
 function appendPlayer(bot){let n=state.players.length+1,id='p'+Math.random().toString(36).slice(2,9),used=new Set(state.players.map(p=>p.name)),bn=BOT_NAMES.find(x=>!used.has('Bot '+x)),name=bot?'Bot '+(bn||n):'Pemain '+n;while(used.has(name))name='Pemain '+(++n);state.players.push(player(id,name,bot))}
 function fillBots(){if(!state||mode==='guest'||state.phase!=='lobby')return;while(state.players.length<MAX_PLAYERS)appendPlayer(true);sync()}
@@ -633,12 +650,12 @@ function removePlayer(id){if(!state||state.phase!=='lobby'||id==='host')return;l
 function setRule(k,v){if(!state||mode==='guest'||!Object.prototype.hasOwnProperty.call(DEFAULT,k)||state.phase!=='lobby')return;state.rules[k]=v;if(k==='stack'&&v)state.rules.challenge=false;if(k==='challenge'&&v)state.rules.stack=false;sync()}
 function begin(){closeHelp();if(!state||mode==='guest')return;let e=start(state);if(e){toast(e);return}localShown=mode==='local'&&state.players.filter(p=>!p.bot).length===1?state.players.find(p=>!p.bot).id:null;modal('');sync()}
 function backLobby(){closeHelp();if(!state||mode==='guest')return;state.phase='lobby';state.turn=0;state.players.forEach(p=>{p.hand=[];p.rank=0});state.pending=null;state.winner=null;state.ranks=[];state.discard=[];state.draw=[];state.catchable=null;localShown=null;modal('');sync()}
-function copyRoom(){if(navigator.clipboard?.writeText)navigator.clipboard.writeText(room).then(()=>toast('Kode disalin!')).catch(()=>showRoomCode());else showRoomCode()}
+function copyRoom(){if(navigator.clipboard?.writeText)navigator.clipboard.writeText(room).then(()=>toast('Kode ruang disalin!')).catch(()=>showRoomCode());else showRoomCode()}
 let dialogAction=null,dialogFocus=null;
 function openDialog(title,message,button,callback,danger=false,extra=''){dialogAction=callback;dialogFocus=document.activeElement;$('customOverlay').innerHTML=`<div class="helpveil" onclick="if(event.target===this)closeDialog()"><section class="helpdialog customdialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="row spread"><h2 id="dialogTitle">${esc(title)}</h2><button class="helpclose" onclick="closeDialog()" aria-label="Tutup">×</button></div><p class="muted">${esc(message)}</p>${extra}<div class="actionrow"><button class="btn ghost" onclick="closeDialog()">Batal</button><button class="btn ${danger?'danger':'primary'}" onclick="confirmDialog()">${esc(button)}</button></div></section></div>`;$('customOverlay').querySelector('.helpclose').focus({preventScroll:true})}
 function closeDialog(){if(!$('customOverlay').innerHTML)return;$('customOverlay').innerHTML='';dialogAction=null;if(dialogFocus?.isConnected)dialogFocus.focus({preventScroll:true});dialogFocus=null}
 function confirmDialog(){let f=dialogAction;closeDialog();if(f)f()}
-function showRoomCode(){openDialog('Kode ruang','Tekan lama kode berikut, lalu pilih Salin.','Tutup',null,false,`<input class="roomcopy" readonly value="${esc(room)}" onclick="this.select()" aria-label="Kode ruang">`);$('customOverlay').querySelector('.roomcopy').focus();$('customOverlay').querySelector('.roomcopy').select()}
+function showRoomCode(){openDialog('Kode ruang','Tahan kode di bawah ini lalu pilih Salin.','Tutup',null,false,`<input class="roomcopy" readonly value="${esc(room)}" onclick="this.select()" aria-label="Kode ruang">`);$('customOverlay').querySelector('.roomcopy').focus();$('customOverlay').querySelector('.roomcopy').select()}
 
 function toast(t){$('toast').textContent=t;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),3200)}
 function beep(freq=400){if(!soundOn)return;try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});let o=audio.createOscillator(),g=audio.createGain();o.connect(g);g.connect(audio.destination);o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.055,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.12);o.start();o.stop(audio.currentTime+.13)}catch{}}
@@ -648,16 +665,16 @@ function cardHTML(c,cls='',click='',label=''){let sy=symbol(c);return `<button d
 function cardBack(click='',disabled=false){return `<button class="card back" aria-label="Ambil kartu" ${click&&!disabled?'onclick="'+click+'"':'disabled'}><span class="oval"><span class="symbol">UNO</span></span></button>`}
 function avatar(p,i){return `<div class="avatar" style="--av:${AV[i%AV.length]}">${p.bot?'✦':esc(p.name.slice(0,1).toUpperCase())}</div>`}
 function modal(html,key=''){if(key&&key===modalKey)return;modalKey=key;$('overlay').innerHTML=html?`<div class="modal"><div class="panel dialog">${html}</div></div>`:''}
-function renderHome(){return `<div class="hero"><section><h1>Satu kartu.<br><em>Seribu kejutan.</em></h1><p class="hero-copy">Main kartu bareng teman, tantang bot, atau bikin aturan sendiri. Jangan lupa teriak UNO!</p><div class="heroart">${cardHTML({c:'blue',v:'7'})}${cardHTML({c:'red',v:'reverse'})}${cardHTML({c:'wild',v:'+4'})}</div></section><section class="panel stack"><h2>Mulai bermain</h2><div class="field"><div class="fieldhead"><label class="muted" for="name">Nama pemain</label><span class="reqbadge">Wajib diisi</span></div><input id="name" required maxlength="20" autocomplete="nickname" placeholder="Masukkan namamu" value="${esc(sessionStorageSafe('unoName')||'')}" oninput="saveName(this.value)"><small id="nameErr" class="fielderr"></small></div><div class="modes"><button class="mode" onclick="setupHost()"><span class="ico">◈</span><span><strong>Buat ruang mabar</strong><small>Undang teman dengan kode ruang</small></span><span class="arrow">›</span></button><div class="joinrow"><input id="joincode" maxlength="6" placeholder="KODE RUANG" aria-label="Kode ruang" onkeydown="if(event.key==='Enter')joinRoom()"><button class="btn primary" onclick="joinRoom()">Gabung</button></div><button class="mode" onclick="setupLocal()"><span class="ico">✦</span><span><strong>Main dengan bot</strong><small>Lawan komputer, tanpa internet</small></span><span class="arrow">›</span></button></div></section></div>`}
+function renderHome(){return `<div class="hero"><section><h1>Satu kartu.<br><em>Seribu kejutan.</em></h1><p class="hero-copy">Main bareng hingga 15 teman secara online, atau adu strategi melawan bot. Jangan lupa teriak UNO!</p><div class="heroart">${cardHTML({c:'blue',v:'7'})}${cardHTML({c:'red',v:'reverse'})}${cardHTML({c:'wild',v:'+4'})}</div></section><section class="panel stack"><h2>Mulai bermain</h2><div class="field"><div class="fieldhead"><label class="muted" for="name">Nama pemain</label><span class="reqbadge">Wajib diisi</span></div><input id="name" required maxlength="20" autocomplete="nickname" placeholder="Tulis namamu di sini" value="${esc(sessionStorageSafe('unoName')||'')}" oninput="saveName(this.value)"><small id="nameErr" class="fielderr"></small></div><div class="modes"><button class="mode" onclick="setupHost()"><span class="ico">◈</span><span><strong>Buat Ruang Baru</strong><small>Main online bareng hingga 15 teman</small></span><span class="arrow">›</span></button><div class="joinrow"><input id="joincode" maxlength="6" placeholder="KODE RUANG" aria-label="Kode ruang" onkeydown="if(event.key==='Enter')joinRoom()"><button class="btn primary" onclick="joinRoom()">Masuk</button></div><button class="mode" onclick="setupLocal()"><span class="ico">✦</span><span><strong>Main Solo (vs Bot)</strong><small>Latihan kapan saja, bisa dimainkan offline</small></span><span class="arrow">›</span></button></div></section></div>`}
 function sessionStorageSafe(k){try{return localStorage.getItem(k)}catch{return ''}}function saveName(v){try{localStorage.setItem('unoName',v)}catch{}}
 const RULES=[['stack','Tumpuk kartu +2 / +4','Penalti bertambah jika pemain berikutnya menumpuk kartu sejenis.'],['drawUntil','Ambil sampai cocok','Terus ambil kartu hingga mendapatkan kartu yang bisa dimainkan.'],['forcePlay','Wajib mainkan kartu yang baru diambil','Jika kartu baru cocok, kamu tidak boleh melewati giliran.'],['sevenZero','Tukar kartu (aturan 7–0)','Angka 7 untuk bertukar tangan; angka 0 untuk memutar semua tangan.'],['challenge','Tantang kartu Wild +4','Pemain yang terkena +4 boleh memeriksa apakah kartu itu dimainkan secara sah.'],['unoPenalty','Hukuman lupa UNO','Ambil 2 kartu jika ketahuan lupa menyatakan UNO.']];
-const HELP={basic:['Cara bermain UNO','Tujuanmu adalah menghabiskan semua kartu. Pada giliranmu, mainkan kartu yang warnanya atau simbolnya cocok dengan kartu di tengah. Wild bisa mengganti warna. Jika tidak bisa atau tidak ingin bermain, ambil kartu dari tumpukan.','Saat akan menyisakan satu kartu, tekan UNO. Pemain yang menghabiskan kartu pertama mendapat peringkat 1. Pemain lain terus bermain sampai semua peringkat ditentukan. Pemain terakhir otomatis mendapat peringkat terakhir.'],lobby:['Ruang persiapan','Tambahkan pemain atau bot sampai maksimal 15 orang. Pilih bermain melawan bot atau bagikan kode ruang untuk bermain bersama teman.','Pengaturan hanya dapat diubah oleh pembuat ruang sebelum ronde dimulai.'],cards:['Jumlah kartu awal','Setiap pemain mendapat jumlah kartu yang sama di awal ronde. Standar UNO adalah 7 kartu.','Lebih sedikit kartu biasanya membuat ronde lebih singkat.'],stack:['Menumpuk penalti','Jika lawan memainkan +2, kamu boleh menumpuk +2; jika lawan memainkan +4, kamu boleh menumpuk +4. Keduanya tidak dapat dicampur.','Contoh: +2 → +2 → +2 = 6 kartu. Pemain yang tidak menumpuk harus mengambil seluruh penalti dan kehilangan giliran. Aturan ini menggantikan tantangan Wild +4.'],drawUntil:['Ambil sampai cocok','Saat mengambil kartu biasa, permainan akan terus mengambil kartu sampai menemukan kartu yang cocok atau tumpukan habis.','Jika aturan ini mati, kamu hanya mengambil satu kartu pada giliran biasa.'],forcePlay:['Wajib mainkan kartu baru','Jika kartu yang baru diambil bisa dimainkan, kamu harus memainkan kartu tersebut.','Jika aturan ini mati, kamu boleh memilih melewati giliran meskipun kartu barumu cocok.'],sevenZero:['Aturan 7–0','Saat memainkan angka 7, pilih seorang lawan untuk menukar seluruh kartu di tangan. Saat memainkan angka 0, semua pemain memberikan tangannya ke pemain berikutnya mengikuti arah permainan.','Efek ini hanya berlaku jika aturan 7–0 diaktifkan.'],challenge:['Tantangan Wild +4','Wild +4 seharusnya hanya dimainkan jika pemain tidak memiliki kartu dengan warna aktif sebelumnya. Pemain yang terkena boleh menerima 4 kartu atau menantang.','Jika tantangan benar, pemain yang mengeluarkan +4 mengambil 4 kartu dan kamu tetap bermain. Jika salah, kamu mengambil 6 kartu dan kehilangan giliran. Tidak tersedia bersama aturan tumpuk penalti.'],unoPenalty:['Hukuman lupa UNO','Tekan UNO sebelum memainkan kartu yang membuat tanganmu tersisa satu, atau segera setelah tersisa satu.','Jika lawan menangkapmu sebelum kesempatan itu berakhir, kamu mengambil dua kartu.'],turn:['Giliran bermain','Nama dengan cahaya keemasan menunjukkan pemain yang sedang bertindak. Kartu dengan garis emas dapat dimainkan. Pilih kartu tersebut atau ambil kartu.','Saat animasi berjalan, tunggu aksi selesai. Nama dan keterangan di tengah menjelaskan siapa melakukan apa.'],draw:['Mengambil kartu','Ketuk tumpukan tertutup atau tombol Ambil kartu. Kartu yang kamu ambil diperlihatkan dan diberi tanda BARU. Kartu lawan tetap rahasia.','Jika kartu baru cocok, mainkan kartu itu atau lewati giliran bila aturan mengizinkan. Jika tidak cocok, giliran berakhir otomatis.'],wild:['Memilih warna Wild','Wild dapat mengubah warna aktif menjadi merah, kuning, hijau, atau biru. Setelah dipilih, warna baru muncul pada pemberitahuan dan indikator di meja.','Kartu berikutnya harus sesuai warna aktif atau simbol yang berlaku. Wild +4 juga memberi penalti sesuai aturan ruang.'],direction:['Arah giliran','Panah ↻ berarti giliran mengikuti nomor kursi dari kecil ke besar, lalu kembali ke kursi 1. Panah ↺ berarti urutannya terbalik. Kartu Reverse membalik arah. Dalam permainan dua pemain, Reverse juga melewati lawan.'],discard:['Kartu di tengah','Kartu ini adalah kartu terakhir yang dimainkan. Nama di bawahnya menunjukkan siapa yang memainkannya.','Cocokkan warna aktif atau angka/simbol, kecuali sedang menerima penalti atau aturan khusus.'],uno:['Tombol UNO','Tekan UNO saat tersisa dua kartu sebelum memainkan satu, atau saat baru tersisa satu. Jika hukuman UNO aktif, lawan bisa menangkap pemain yang lupa.'],history:['Riwayat aksi','Daftar ini menampilkan tindakan terbaru, termasuk kartu yang dimainkan, penalti, dan perubahan giliran. Kartu rahasia lawan tidak ditampilkan.'],swap:['Menukar tangan','Pilih salah satu lawan. Semua kartu di tanganmu dan tangannya akan ditukar. Ini adalah efek angka 7 ketika aturan 7–0 aktif.'],privacy:['Bergantian perangkat','Serahkan perangkat ke pemain yang disebutkan. Tekan Aku siap setelah pemain sebelumnya tidak melihat layar. Kartu pribadi disembunyikan sampai pemain siap.']};
+const HELP={basic:['Cara bermain UNO','Tujuanmu adalah menghabiskan semua kartu. Pada giliranmu, mainkan kartu yang warnanya atau simbolnya cocok dengan kartu di tengah. Wild bisa mengganti warna. Jika tidak bisa atau tidak ingin bermain, ambil kartu dari tumpukan.','Saat akan menyisakan satu kartu, tekan UNO. Pemain yang menghabiskan kartu pertama mendapat peringkat 1. Pemain lain terus bermain sampai semua peringkat ditentukan. Pemain terakhir otomatis mendapat peringkat terakhir.'],lobby:['Ruang persiapan','Tambahkan pemain atau bot sampai maksimal 15 orang. Pilih bermain melawan bot atau bagikan kode ruang untuk bermain bersama teman.','Pengaturan hanya dapat diubah oleh pembuat ruang sebelum ronde dimulai.'],cards:['Jumlah kartu awal','Setiap pemain mendapat jumlah kartu yang sama di awal ronde. Standar UNO adalah 7 kartu.','Lebih sedikit kartu biasanya membuat ronde lebih singkat.'],stack:['Menumpuk penalti','Jika lawan memainkan +2, kamu boleh menumpuk +2; jika lawan memainkan +4, kamu boleh menumpuk +4. Keduanya tidak dapat dicampur.','Contoh: +2 → +2 → +2 = 6 kartu. Pemain yang tidak menumpuk harus mengambil seluruh penalti dan kehilangan giliran. Aturan ini menggantikan tantangan Wild +4.'],drawUntil:['Ambil sampai cocok','Saat mengambil kartu biasa, permainan akan terus mengambil kartu sampai menemukan kartu yang cocok atau tumpukan habis.','Jika aturan ini mati, kamu hanya mengambil satu kartu pada giliran biasa.'],forcePlay:['Wajib mainkan kartu baru','Jika kartu yang baru diambil bisa dimainkan, kamu harus memainkan kartu tersebut.','Jika aturan ini mati, kamu boleh memilih melewati giliran meskipun kartu barumu cocok.'],sevenZero:['Aturan 7–0','Saat memainkan angka 7, pilih seorang lawan untuk menukar seluruh kartu di tangan. Saat memainkan angka 0, semua pemain memberikan tangannya ke pemain berikutnya mengikuti arah permainan.','Efek ini hanya berlaku jika aturan 7–0 diaktifkan.'],challenge:['Tantangan Wild +4','Wild +4 seharusnya hanya dimainkan jika pemain tidak memiliki kartu dengan warna aktif sebelumnya. Pemain yang terkena boleh menerima 4 kartu atau menantang.','Jika tantangan benar, pemain yang mengeluarkan +4 mengambil 4 kartu dan kamu tetap bermain. Jika salah, kamu mengambil 6 kartu dan kehilangan giliran. Tidak tersedia bersama aturan tumpuk penalti.'],unoPenalty:['Hukuman lupa UNO','Tekan UNO sebelum memainkan kartu yang membuat tanganmu tersisa satu, atau segera setelah tersisa satu.','Jika lawan menangkapmu sebelum kesempatan itu berakhir, kamu mengambil dua kartu.'],turn:['Giliran bermain','Nama dengan cahaya keemasan menunjukkan pemain yang sedang bertindak. Kartu dengan garis emas dapat dimainkan. Pilih kartu tersebut atau ambil kartu.','Tunggu animasi selesai sebelum mengambil giliran.'],draw:['Mengambil kartu','Ketuk tumpukan tertutup atau tombol Ambil kartu. Kartu yang kamu ambil diperlihatkan dan diberi tanda BARU. Kartu lawan tetap rahasia.','Jika kartu baru cocok, mainkan kartu itu atau lewati giliran bila aturan mengizinkan. Jika tidak cocok, giliran berakhir otomatis.'],wild:['Memilih warna Wild','Wild dapat mengubah warna aktif menjadi merah, kuning, hijau, atau biru. Setelah dipilih, warna baru muncul pada pemberitahuan dan indikator di meja.','Kartu berikutnya harus sesuai warna aktif atau simbol yang berlaku. Wild +4 juga memberi penalti sesuai aturan ruang.'],direction:['Arah giliran','Panah ↻ berarti giliran mengikuti nomor kursi dari kecil ke besar, lalu kembali ke kursi 1. Panah ↺ berarti urutannya terbalik. Kartu Reverse membalik arah. Dalam permainan dua pemain, Reverse juga melewati lawan.'],discard:['Kartu di tengah','Kartu ini adalah kartu terakhir yang dimainkan. Nama di bawahnya menunjukkan siapa yang memainkannya.','Cocokkan warna aktif atau angka/simbol, kecuali sedang menerima penalti atau aturan khusus.'],uno:['Tombol UNO','Tekan UNO saat tersisa dua kartu sebelum memainkan satu, atau saat baru tersisa satu. Jika hukuman UNO aktif, lawan bisa menangkap pemain yang lupa.'],history:['Riwayat aksi','Daftar ini menampilkan tindakan terbaru, termasuk kartu yang dimainkan, penalti, dan perubahan giliran. Kartu rahasia lawan tidak ditampilkan.'],swap:['Menukar tangan','Pilih salah satu lawan. Semua kartu di tanganmu dan tangannya akan ditukar. Ini adalah efek angka 7 ketika aturan 7–0 aktif.'],privacy:['Bergantian perangkat','Serahkan perangkat ke pemain yang disebutkan. Tekan Aku siap setelah pemain sebelumnya tidak melihat layar. Kartu pribadi disembunyikan sampai pemain siap.']};
 function helpBtn(k){return `<button class="helpbtn" type="button" aria-label="Bantuan: ${esc(HELP[k]?.[0]||'cara bermain')}" onclick="openHelp('${k}')">?</button>`}
 let helpFocus=null;
 function openHelp(k){let a=HELP[k]||HELP.basic;if(k==='basic')a=[...a,'Kartu +2 membuat lawan mengambil dua kartu. Skip melewati giliran, Reverse membalik arah. Wild mengganti warna. Wild +4 mengganti warna dan memberi empat kartu.','Di ruang persiapan, kamu bisa mengaktifkan tumpuk penalti, aturan 7–0, ambil sampai cocok, dan aturan tambahan lain. Pemain yang sudah mendapat peringkat tidak ikut lagi.'];helpFocus=document.activeElement;$('helpOverlay').innerHTML=`<div class="helpveil" onclick="if(event.target===this)closeHelp()"><section class="helpdialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="row spread"><span class="eyebrow">PANDUAN PERMAINAN</span><button class="helpclose" onclick="closeHelp()" aria-label="Tutup bantuan">×</button></div><h2 id="helpTitle">${esc(a[0])}</h2>${a.slice(1).map(t=>`<p>${esc(t)}</p>`).join('')}<button class="btn primary wide" onclick="closeHelp()">Mengerti</button></section></div>`;document.querySelector('.helpclose')?.focus()}
 function closeHelp(){if(!$('helpOverlay').innerHTML)return;$('helpOverlay').innerHTML='';if(helpFocus?.isConnected)helpFocus.focus({preventScroll:true});helpFocus=null}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('customOverlay').innerHTML)closeDialog();else if($('helpOverlay').innerHTML)closeHelp()}});
-function renderLobby(v){let editable=mode!=='guest',num=v.players.length;return `<div class="lobbyhead"><button class="btn ghost" onclick="home(true)">← Menu utama</button><span class="tag">${mode==='local'?'LAWAN BOT':'MABAR'}</span></div><div class="lobbyhero"><div class="lobbyintro"><span class="eyebrow">PERSIAPAN</span><h1>Siap bermain?</h1><p>Atur pemain dan pilih aturan sebelum memulai ronde.</p></div><div class="lobbyart" aria-hidden="true"><div class="floatdeck">${cardHTML({c:'blue',v:'7'})}${cardHTML({c:'yellow',v:'skip'})}${cardHTML({c:'red',v:'+2'})}</div></div></div><div class="lobbygrid"><section class="panel stack roster"><div class="row spread"><div><div class="sectionlabel">01 • Pemain</div><h2>Daftar pemain</h2></div><span class="countbadge">${num} / ${MAX_PLAYERS}</span></div><div class="seatmeter" aria-label="${num} dari ${MAX_PLAYERS} tempat terisi">${Array.from({length:MAX_PLAYERS},(_,i)=>`<i class="${i<num?'filled':''}"></i>`).join('')}</div>${mode!=='local'?`<div class="notice roomnotice"><small>KODE RUANG</small><div class="row spread"><div class="roomcode">${esc(room)}</div><button class="mini" onclick="copyRoom()">Salin kode</button></div><p>Bagikan kode ini kepada temanmu.</p></div>`:''}<div class="playerlist ${num>6?'manyroster':''}">${v.players.map((p,i)=>`<div class="player"><span class="seatindex">${i+1}</span>${avatar(p,i)}<div class="who"><strong>${esc(p.name)} ${p.id===myId?'(Kamu)':''}</strong><small>${p.id==='host'?(mode==='local'?'Kamu':'Pembuat ruang'):p.bot?'Bot':'Teman'}</small></div>${editable&&p.id!=='host'?`<button class="mini danger" onclick="removePlayerByIndex(${i})" aria-label="Hapus pemain">×</button>`:''}</div>`).join('')}</div>${editable?`<div class="row"><button class="btn ghost wide" ${num>=MAX_PLAYERS?'disabled':''} onclick="addPlayer(true)">+ Bot</button></div><div class="row rosterextras"><button class="mini" ${num>=MAX_PLAYERS?'disabled':''} onclick="fillBots()">Isi hingga 15 pemain</button><button class="mini" ${v.players.some(p=>p.bot)?'':'disabled'} onclick="clearBots()">Hapus semua bot</button></div>`:`<div class="notice">Menunggu pembuat ruang memulai permainan.</div>`}</section><section class="panel rulepanel"><div class="row spread"><div><div class="sectionlabel">02 • Pengaturan</div><h2>Aturan permainan</h2></div>${editable?'<button class="mini" onclick="resetRules()">Atur ulang</button>':'<span class="tag">Hanya pembuat ruang</span>'}</div><p class="settingsintro">Aturan dasar UNO sudah aktif. Sesuaikan aturan tambahan jika diinginkan.</p><div class="rule"><div><strong>Jumlah kartu awal</strong><small>Kartu yang diterima setiap pemain. </small></div><div class="cardchoices" aria-label="Jumlah kartu awal">${[5,7,9,10,12].map(n=>`<button class="mini ${n===v.rules.cards?'selected':''}" aria-pressed="${n===v.rules.cards}" ${editable?'':'disabled'} onclick="setRule('cards',${n})">${n}</button>`).join('')}</div></div>${RULES.map(([k,t,d])=>`<div class="rule"><div><strong>${t}</strong><small>${d}</small></div><div class="switchwrap"><button role="switch" aria-label="${t}" aria-checked="${v.rules[k]}" class="switch ${v.rules[k]?'on':''}" ${editable?'':'disabled'} onclick="setRule('${k}',${!v.rules[k]})"></button><span>${v.rules[k]?'Aktif':'Mati'}</span></div></div>`).join('')}<div class="notice rule-note">Tumpuk penalti dan tantangan Wild +4 tidak dapat aktif bersamaan. Mengaktifkan salah satunya akan mematikan yang lain.</div></section></div>${editable?`<div class="startbar"><div><strong>${num} pemain siap</strong><small>${v.rules.cards} kartu awal • ${RULES.filter(([k])=>v.rules[k]).length} aturan tambahan aktif</small></div><button class="btn primary startgame" ${num<2?'disabled':''} onclick="begin()">Mulai permainan <span>→</span></button></div>`:''}`}
+function renderLobby(v){let editable=mode!=='guest',num=v.players.length;return `<div class="lobbyhead"><button class="btn ghost" onclick="home(true)">← Menu utama</button><span class="tag">${mode==='local'?'SOLO VS BOT':'BERMAIN'}</span></div><div class="lobbyhero"><div class="lobbyintro"><span class="eyebrow">MEJA PERSIAPAN</span><h1>Siap bermain?</h1><p>Atur pemain dan sesuaikan aturan main sebelum ronde dimulai.</p></div><div class="lobbyart" aria-hidden="true"><div class="floatdeck">${cardHTML({c:'blue',v:'7'})}${cardHTML({c:'yellow',v:'skip'})}${cardHTML({c:'red',v:'+2'})}</div></div></div><div class="lobbygrid"><section class="panel stack roster"><div class="row spread"><div><div class="sectionlabel">01 • Pemain</div><h2>Daftar pemain</h2></div><span class="countbadge">${num} / ${MAX_PLAYERS}</span></div><div class="seatmeter" aria-label="${num} dari ${MAX_PLAYERS} tempat terisi">${Array.from({length:MAX_PLAYERS},(_,i)=>`<i class="${i<num?'filled':''}"></i>`).join('')}</div>${mode!=='local'?`<div class="notice roomnotice"><small>KODE RUANG</small><div class="row spread"><div class="roomcode">${esc(room)}</div><button class="mini" onclick="copyRoom()">Salin kode</button></div><p>Bagikan kode ini ke temanmu untuk ikut bergabung.</p></div>`:''}<div class="playerlist ${num>6?'manyroster':''}">${v.players.map((p,i)=>`<div class="player"><span class="seatindex">${i+1}</span>${avatar(p,i)}<div class="who"><strong>${esc(p.name)} ${p.id===myId?'(Kamu)':''}</strong><small>${p.id==='host'?(mode==='local'?'Kamu':'Host'):p.bot?'Bot':'Teman'}</small></div>${editable&&p.id!=='host'?`<button class="mini danger" onclick="removePlayerByIndex(${i})" aria-label="Hapus pemain">×</button>`:''}</div>`).join('')}</div>${editable?`<div class="row"><button class="btn ghost wide" ${num>=MAX_PLAYERS?'disabled':''} onclick="addPlayer(true)">+ Bot</button></div><div class="row rosterextras"><button class="mini" ${num>=MAX_PLAYERS?'disabled':''} onclick="fillBots()">Isi hingga 15 pemain</button><button class="mini" ${v.players.some(p=>p.bot)?'':'disabled'} onclick="clearBots()">Hapus semua bot</button></div>`:`<div class="notice">Menunggu Host memulai ronde…</div>`}</section><section class="panel rulepanel"><div class="row spread"><div><div class="sectionlabel">02 • Pengaturan</div><h2>Aturan permainan</h2></div>${editable?'<button class="mini" onclick="resetRules()">Atur ulang</button>':'<span class="tag">Khusus Host</span>'}</div><p class="settingsintro">Aturan dasar UNO sudah aktif. Sesuaikan aturan tambahan jika diinginkan.</p><div class="rule"><div><strong>Jumlah kartu awal</strong><small>Kartu yang diterima setiap pemain. </small></div><div class="cardchoices" aria-label="Jumlah kartu awal">${[5,7,9,10,12].map(n=>`<button class="mini ${n===v.rules.cards?'selected':''}" aria-pressed="${n===v.rules.cards}" ${editable?'':'disabled'} onclick="setRule('cards',${n})">${n}</button>`).join('')}</div></div>${RULES.map(([k,t,d])=>`<div class="rule"><div><strong>${t}</strong><small>${d}</small></div><div class="switchwrap"><button role="switch" aria-label="${t}" aria-checked="${v.rules[k]}" class="switch ${v.rules[k]?'on':''}" ${editable?'':'disabled'} onclick="setRule('${k}',${!v.rules[k]})"></button><span>${v.rules[k]?'Aktif':'Mati'}</span></div></div>`).join('')}<div class="notice rule-note">Tumpuk penalti dan tantangan Wild +4 tidak dapat aktif bersamaan. Mengaktifkan salah satunya akan mematikan yang lain.</div></section></div>${editable?`<div class="startbar"><div><strong>${num} pemain siap</strong><small>${v.rules.cards} kartu awal • ${RULES.filter(([k])=>v.rules[k]).length} aturan tambahan aktif</small></div><button class="btn primary startgame" ${num<2?'disabled':''} onclick="begin()">Mulai Ronde <span>→</span></button></div>`:''}`}
 
 function removePlayerByIndex(i){if(state?.players[i])removePlayer(state.players[i].id)}function resetRules(){if(state){state.rules={...DEFAULT};sync()}}
 function chooseCard(id){if(animating||guestWaiting)return;let c=view?.hand.find(x=>x.id===id);if(!c||!view.playable.includes(id))return;if(c.c==='wild'){chosenCard=id;modal(`<h2>Pilih warna</h2><p class="muted">Kartu berikutnya akan mengikuti warna ini.</p><div class="colorgrid">${COLORS.map(c=>`<button style="--chip:var(--${c})" onclick="playWild('${c}')">${CL[c]}</button>`).join('')}</div><button class="btn ghost" onclick="modal('')">Batal</button>`,'wild-'+id)}else dispatch({type:'play',card:id})}
@@ -669,13 +686,13 @@ function eventMarkup(t){return `<div class="eventicon">${esc(t.icon)}</div><div 
 function rankChip(p,n){return `<span class="rankchip ${p?.id===myId?'rankme':''}"><b>${n===1?'🥇':n===2?'🥈':n===3?'🥉':'#'+n}</b> ${esc(p?.name||'Pemain')}</span>`}
 function rankStrip(v){let list=v.players.filter(p=>p.rank).sort((a,b)=>a.rank-b.rank);return `<div id="rankStrip" class="rankstrip" ${list.length?'':'hidden'}><span class="ranklabel">Peringkat</span>${list.map(p=>rankChip(p,p.rank)).join('')}</div>`}
 function renderGame(v){let current=v.players[v.turn]||v.players[0],me=v.players.find(p=>p.id===myId),own=!!current&&current.id===myId&&!current.bot&&v.phase==='game';let privacy=false,waitBot=false;let visible=true,hand=me?.rank?[]:v.hand,playable=own&&!privacy?v.playable:[],canAct=own&&!privacy,canUno=visible&&((canAct&&me?.count===2&&!v.pending&&v.called!==myId)||(me?.count===1&&v.catchable===myId)),canCatch=visible&&!me?.rank&&v.catchable&&v.catchable!==myId&&v.rules.unoPenalty;let evt=lastAction?eventText(v,privateEvent(lastAction,visible?myId:null)):eventText(v,null);let pending=v.pending?.kind==='challenge',hint=canAct?(pending?'Pilih ambil 4 kartu atau tantang Wild +4.':v.pending?'Selesaikan pilihan terlebih dahulu.':v.debt?`Penalti saat ini +${v.debt}. Mainkan ${v.debtType} untuk meneruskan penalti, atau ambil ${v.debt} kartu.`:v.drawn!==null?'Kartu baru cocok. Mainkan kartu baru'+(v.rules.forcePlay?'':', atau lewati giliran')+'.':playable.length?'Sentuh kartu bergaris emas untuk memainkannya, atau ambil kartu.':'Tidak ada kartu cocok. Ambil kartu.'):me?.rank?'Kamu sudah meraih peringkat '+me.rank+'. Saksikan pemain lain sampai selesai.':'Tunggu '+current.name+' menyelesaikan giliran.';let drawInfo=lastDraw?.actor===myId&&visible?lastDraw.cards||[]:[];
-return `<div class="gamewrap"><div class="gamebar"><button class="btn ghost" onclick="home(true)">← Keluar</button><div style="text-align:center"><div class="turnlabel turnpill ${canAct?'own':''}">${v.phase==='end'?'Permainan selesai':canAct?'Giliran kamu':esc(current.name)+' bermain'}</div><small>${v.phase==='end'?'Permainan selesai':canAct?'Pilih aksi di bawah':current.bot?'Bot sedang berpikir…':'Menunggu pemain…'}</small></div><span class="tag">${room?'RUANG '+esc(room):'LAWAN BOT'}</span></div><div class="gamegrid"><section class="table" style="--active-card:var(--${v.color||'red'})"><div class="seathead"><span>URUTAN PEMAIN · ${v.players.length} orang</span><span>Nomor kursi</span></div><div class="opponents ${v.players.length>6?'crowded':''}" style="--seats:${Math.min(v.players.length,5)}">${v.players.map((p,i)=>`<div class="opp ${!p.rank&&i===v.turn?'active':''} ${p.rank?'ranked':''}" data-player="${esc(p.id)}" title="${esc(p.name)} · kursi ${i+1}"><span class="seatindex">${i+1}</span>${avatar(p,i)}<strong>${esc(p.name)}${p.id===myId&&visible?' · Kamu':''}</strong><div class="smallcards" aria-hidden="true"><i></i><i></i><i></i></div><small data-count="${esc(p.id)}" class="${p.count===1?'uno-mark':''}">${p.rank?'Peringkat '+p.rank:p.count===1?'UNO! · 1':p.count+' kartu'}</small><div class="turnbadge">${p.rank?'SELESAI':i===v.turn?'GILIRAN':p.bot?'BOT':'PEMAIN'}</div></div>`).join('')}</div>${rankStrip(v)}<div class="eventbox ${evt.tone||''}" role="status" aria-live="polite">${eventMarkup(evt)}</div><div class="gamealerts" aria-live="polite"><div id="penaltyHud">${penaltyMarkup(v.debt||(pending?4:0),v.debtType||(pending?'+4':null),v.rules.stack,pending)}</div><div id="colorFlash" class="colorflash" hidden></div></div><div class="centerplay"><div class="pile drawpile">${cardBack("dispatch({type:'draw'})",!canAct||!!v.pending||v.drawn!==null)}<small>AMBIL · <span data-deck>${v.deckCount}</span></small></div><div class="pile discardpile">${v.top?cardHTML(v.top,'topcard'):''}<small>TERAKHIR${lastPlay?' · '+esc(nameOf(v,lastPlay.actor)):''}</small></div></div><div class="tablefoot"><span class="activecolor"><span class="colorchip" style="--chip:var(--${v.color||'red'})"></span><span>Warna: <b data-color>${CL[v.color]||''}</b></span></span><span class="directionpill"><span class="dir">${v.dir===1?'↻':'↺'}</span><span data-dir>${v.dir===1?'Searah':'Berlawanan'}</span></span></div></section><aside class="panel side"><h3>Riwayat aksi</h3><div class="log">${v.log.map(x=>`<div>${esc(x)}</div>`).join('')}</div></aside></div><section class="panel handpanel ${canAct?'mine':''}"><div class="handhead"><div><h3>${me?.rank?'Peringkat '+me.rank:'Kartu kamu'} ${!me?.rank?`<small>· ${me?.count||0} kartu</small>`:''}</h3><small>${me?.rank?'Kamu sudah selesai bermain.':own?playable.length+' kartu bisa dimainkan':'Menunggu giliran'}</small></div><div class="row">${canUno?`<button class="btn uno" onclick="dispatch({type:'uno'})">UNO!</button>`:''}${canCatch?`<button class="btn danger" onclick="dispatch({type:'catch'})">Tangkap UNO</button>`:''}</div></div><div class="hand">${hand.map(c=>cardHTML(c,(playable.includes(c.id)?'playable':'unplayable')+(drawInfo.some(d=>d.id===c.id)?' newdraw':''),playable.includes(c.id)?`chooseCard(${c.id})`:'' )).join('')}${me?.rank?'<div class="spectator">'+(me.rank===1?'🏆':'✓')+' <strong>Peringkat '+me.rank+'</strong><span>'+(v.phase==='end'?'Semua peringkat sudah ditentukan.':'Pemain lain masih melanjutkan permainan.')+'</span></div>':''}</div><div class="actions">${canAct&&pending?`<div class="decision"><h3>${esc(nameOf(v,v.pending.offender))} memainkan Wild +4</h3><p>Ambil 4 kartu, atau tantang jika menurutmu ia masih punya kartu dengan warna aktif sebelumnya. Tantangan yang salah membuatmu mengambil 6 kartu.</p><div class="actionrow"><button class="btn primary" onclick="dispatch({type:'accept'})">Ambil 4 kartu</button><button class="btn danger" onclick="dispatch({type:'challenge'})">Tantang +4</button></div></div>`:canAct&&!v.pending?`<div class="actionrow">${v.drawn===null?`<button class="btn primary" onclick="dispatch({type:'draw'})">${v.debt?'Ambil '+v.debt+' kartu':'Ambil kartu'}</button>`:!v.rules.forcePlay?`<button class="btn ghost" onclick="dispatch({type:'pass'})">Lewati giliran →</button>`:''}${v.debt&&playable.length?`<button class="btn ghost" onclick="focusStack()">Tumpuk ${esc(v.debtType)}</button>`:''}</div>`:''}<div class="actionhint">${esc(hint)} ${canAct&&(pending||v.debt||v.drawn!==null)?helpBtn(pending?'challenge':v.debt?'stack':'draw'):''}</div></div></section><details class="mobilelog"><summary>Riwayat aksi permainan</summary><div class="log">${v.log.map(x=>`<div>${esc(x)}</div>`).join('')}</div></details></div>`}
+return `<div class="gamewrap"><div class="gamebar"><button class="btn ghost" onclick="home(true)">← Keluar</button><div style="text-align:center"><div class="turnlabel turnpill ${canAct?'own':''}">${v.phase==='end'?'Permainan selesai':canAct?'Giliran kamu':esc(current.name)+' bermain'}</div><small>${v.phase==='end'?'Permainan selesai':canAct?'Pilih aksi di bawah':current.bot?'Bot sedang berpikir…':'Menunggu pemain…'}</small></div><span class="tag">${room?'RUANG '+esc(room):'SOLO VS BOT'}</span></div><div class="gamegrid"><section class="table" style="--active-card:var(--${v.color||'red'})"><div class="seathead"><span>URUTAN PEMAIN · ${v.players.length} orang</span><span>Nomor kursi</span></div><div class="opponents ${v.players.length>6?'crowded':''}" style="--seats:${Math.min(v.players.length,5)}">${v.players.map((p,i)=>`<div class="opp ${!p.rank&&i===v.turn?'active':''} ${p.rank?'ranked':''}" data-player="${esc(p.id)}" title="${esc(p.name)} · kursi ${i+1}"><span class="seatindex">${i+1}</span>${avatar(p,i)}<strong>${esc(p.name)}${p.id===myId&&visible?' · Kamu':''}</strong><div class="smallcards" aria-hidden="true"><i></i><i></i><i></i></div><small data-count="${esc(p.id)}" class="${p.count===1?'uno-mark':''}">${p.rank?'Peringkat '+p.rank:p.count===1?'UNO! · 1':p.count+' kartu'}</small><div class="turnbadge">${p.rank?'SELESAI':i===v.turn?'GILIRAN':p.bot?'BOT':'PEMAIN'}</div></div>`).join('')}</div>${rankStrip(v)}<div class="eventbox ${evt.tone||''}" role="status" aria-live="polite">${eventMarkup(evt)}</div><div class="gamealerts" aria-live="polite"><div id="penaltyHud">${penaltyMarkup(v.debt||(pending?4:0),v.debtType||(pending?'+4':null),v.rules.stack,pending)}</div><div id="colorFlash" class="colorflash" hidden></div></div><div class="centerplay"><div class="pile drawpile">${cardBack("dispatch({type:'draw'})",!canAct||!!v.pending||v.drawn!==null)}<small>AMBIL · <span data-deck>${v.deckCount}</span></small></div><div class="pile discardpile">${v.top?cardHTML(v.top,'topcard'):''}<small>TERAKHIR${lastPlay?' · '+esc(nameOf(v,lastPlay.actor)):''}</small></div></div><div class="tablefoot"><span class="activecolor"><span class="colorchip" style="--chip:var(--${v.color||'red'})"></span><span>Warna: <b data-color>${CL[v.color]||''}</b></span></span><span class="directionpill"><span class="dir">${v.dir===1?'↻':'↺'}</span><span data-dir>${v.dir===1?'Searah':'Berlawanan'}</span></span></div></section><aside class="panel side"><h3>Riwayat aksi</h3><div class="log">${v.log.map(x=>`<div>${esc(x)}</div>`).join('')}</div></aside></div><section class="panel handpanel ${canAct?'mine':''}"><div class="handhead"><div><h3>${me?.rank?'Peringkat '+me.rank:'Kartu kamu'} ${!me?.rank?`<small>· ${me?.count||0} kartu</small>`:''}</h3><small>${me?.rank?'Kamu sudah selesai bermain.':own?playable.length+' kartu bisa dimainkan':'Menunggu giliran'}</small></div><div class="row">${canUno?`<button class="btn uno" onclick="dispatch({type:'uno'})">UNO!</button>`:''}${canCatch?`<button class="btn danger" onclick="dispatch({type:'catch'})">Tangkap UNO</button>`:''}</div></div><div class="hand">${hand.map(c=>cardHTML(c,(playable.includes(c.id)?'playable':'unplayable')+(drawInfo.some(d=>d.id===c.id)?' newdraw':''),playable.includes(c.id)?`chooseCard(${c.id})`:'' )).join('')}${me?.rank?'<div class="spectator">'+(me.rank===1?'🏆':'✓')+' <strong>Peringkat '+me.rank+'</strong><span>'+(v.phase==='end'?'Semua peringkat sudah ditentukan.':'Pemain lain masih melanjutkan permainan.')+'</span></div>':''}</div><div class="actions">${canAct&&pending?`<div class="decision"><h3>${esc(nameOf(v,v.pending.offender))} memainkan Wild +4</h3><p>Ambil 4 kartu, atau tantang jika menurutmu ia masih punya kartu dengan warna aktif sebelumnya. Tantangan yang salah membuatmu mengambil 6 kartu.</p><div class="actionrow"><button class="btn primary" onclick="dispatch({type:'accept'})">Ambil 4 kartu</button><button class="btn danger" onclick="dispatch({type:'challenge'})">Tantang +4</button></div></div>`:canAct&&!v.pending?`<div class="actionrow">${v.drawn===null?`<button class="btn primary" onclick="dispatch({type:'draw'})">${v.debt?'Ambil '+v.debt+' kartu':'Ambil kartu'}</button>`:!v.rules.forcePlay?`<button class="btn ghost" onclick="dispatch({type:'pass'})">Lewati giliran →</button>`:''}${v.debt&&playable.length?`<button class="btn ghost" onclick="focusStack()">Tumpuk ${esc(v.debtType)}</button>`:''}</div>`:''}<div class="actionhint">${esc(hint)} ${canAct&&(pending||v.debt||v.drawn!==null)?helpBtn(pending?'challenge':v.debt?'stack':'draw'):''}</div></div></section><details class="mobilelog"><summary>Riwayat aksi permainan</summary><div class="log">${v.log.map(x=>`<div>${esc(x)}</div>`).join('')}</div></details></div>`}
 function penaltyMarkup(n,type,stack,pending=false){return n?`<div class="penaltyhud"><div class="penaltynumber">+${n}</div><div class="penaltycopy"><strong>${stack?'TOTAL TUMPUKAN':'PENALTI KARTU'}</strong><small>${stack?'Kartu '+type+' dapat ditumpuk':pending?'Wild +4 • pilih respons':'Ambil '+n+' kartu'}</small></div></div>`:'<div class="quietstatus"><span>●</span> Tidak ada penalti aktif</div>'}
 function updatePenalty(n,type,stack,pending=false){let el=$('penaltyHud');if(!el)return;el.innerHTML=penaltyMarkup(n,type,stack,pending);if(n&&!reduceMotion())el.firstElementChild?.animate([{transform:'scale(.96)',opacity:.75},{transform:'scale(1.025)',opacity:1},{transform:'scale(1)',opacity:1}],{duration:390,easing:'ease-out'})}
 async function flashColor(v,e,gen){let el=$('colorFlash');if(!el)return;el.hidden=false;el.style.setProperty('--chosen','var(--'+e.color+')');el.innerHTML=`<div class="colorflashinner"><div class="colorswatch"></div><div><small>WARNA BARU</small><strong>${CL[e.color]}</strong><span>Dipilih oleh ${esc(nameOf(v,e.actor))}</span></div></div>`;if(!reduceMotion()&&el.animate)el.animate([{opacity:0,transform:'translate3d(0,10px,0) scale(.92)'},{opacity:1,transform:'translate3d(0,0,0) scale(1.03)',offset:.24},{opacity:1,transform:'translate3d(0,0,0) scale(1)',offset:.78},{opacity:0,transform:'translate3d(0,-8px,0) scale(.97)'}],{duration:1750,easing:'ease',fill:'forwards'});await pause(reduceMotion()?750:1750);if(gen===animGen&&el.isConnected)el.hidden=true}
 function focusStack(){let el=document.querySelector('.hand .playable');if(el){el.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});el.focus({preventScroll:true})}}
 
-function renderBase(){let v=view;$('status').textContent=mode==='home'?'':mode==='local'?'LAWAN BOT':mode==='host'?(fbDb?'RUANG SIAP':'MENGHUBUNGKAN…'):'MABAR';if(mode==='home'){$('app').innerHTML=renderHome();return}if(!v){$('app').innerHTML=`<section class="panel stack" style="max-width:450px;margin:60px auto;text-align:center"><h2>Menghubungkan ke ruang ${esc(room)}…</h2><p class="muted">Pastikan pembuat ruang masih membuka game.</p><button class="btn ghost" onclick="home()">Batal</button></section>`;return}if(v.phase==='lobby'){modal('');$('app').innerHTML=renderLobby(v);return}let oldHand=document.querySelector('.hand'),oldScroll=oldHand?.scrollLeft||0,oldRects=new Map([...document.querySelectorAll('.hand [data-card]')].map(el=>[el.dataset.card,el.getBoundingClientRect()]));let oldLog=document.querySelector('.mobilelog')?.open;$('app').innerHTML=renderGame(v);let hand=document.querySelector('.hand');if(hand){hand.scrollLeft=oldScroll;if(!reduceMotion())for(let el of hand.querySelectorAll('[data-card]')){let a=oldRects.get(el.dataset.card),b=el.getBoundingClientRect();if(a&&Math.abs(a.x-b.x)>1&&validRect(b))el.animate([{transform:`translate3d(${a.x-b.x}px,0,0)`},{transform:'translate3d(0,0,0)'}],{duration:400,easing:'cubic-bezier(.22,.8,.24,1)'})}}if(oldLog&&document.querySelector('.mobilelog'))document.querySelector('.mobilelog').open=true;let current=v.players[v.turn];if(v.phase==='end'){let ranks=v.players.slice().sort((a,b)=>a.rank-b.rank);modal(`<div class="winicon">🏆</div><h2>Hasil permainan</h2><p class="muted">${esc(ranks[0].name)} meraih peringkat pertama!</p><div class="ranklist">${ranks.map(p=>`<div class="rankrow ${p.id===myId?'rankme':''}"><b>${p.rank===1?'🥇':p.rank===2?'🥈':p.rank===3?'🥉':'#'+p.rank}</b><span>${esc(p.name)}${p.id===myId?' · Kamu':''}</span><small>${p.rank===ranks.length&&p.count?'Sisa '+p.count+' kartu':'Selesai'}</small></div>`).join('')}</div>${mode!=='guest'?'<button class="btn primary" onclick="begin()">Main lagi</button><button class="btn ghost" onclick="backLobby()">Kembali ke ruang</button>':'<p class="muted">Menunggu pembuat ruang memulai permainan baru.</p>'}<button class="btn ghost" onclick="home(true)">Keluar</button>`,'end-'+v.rev);return}if(current.id===myId&&!current.bot&&v.pending){if(v.pending.kind==='challenge'){modal('')}else modal(`<h2>Tukar kartu (7)</h2><p class="muted">Pilih pemain untuk bertukar semua kartu.</p>${v.players.filter(p=>p.id!==myId&&!p.rank).map(p=>`<button class="btn ghost" onclick="swapByIndex(${v.players.indexOf(p)})">${esc(p.name)} · ${p.count} kartu</button>`).join('')}`,'swap-'+v.rev);return}if(!modalKey.startsWith('wild-')||!v.playable.includes(chosenCard))modal('')}
+function renderBase(){let v=view;$('status').textContent=mode==='home'?'':mode==='local'?'SOLO VS BOT':mode==='host'?(fbDb?'MEJA SIAP':'MENYAMBUNG…'):'BERMAIN';if(mode==='home'){$('app').innerHTML=renderHome();return}if(!v){$('app').innerHTML=`<section class="panel stack" style="max-width:450px;margin:60px auto;text-align:center"><h2>Menghubungkan ke meja ${esc(room)}…</h2><p class="muted">Menunggu konfirmasi dari Host. Pastikan meja masih aktif.</p><button class="btn ghost" onclick="home()">Batal</button></section>`;return}if(v.phase==='lobby'){modal('');$('app').innerHTML=renderLobby(v);return}let oldHand=document.querySelector('.hand'),oldScroll=oldHand?.scrollLeft||0,oldRects=new Map([...document.querySelectorAll('.hand [data-card]')].map(el=>[el.dataset.card,el.getBoundingClientRect()]));let oldLog=document.querySelector('.mobilelog')?.open;$('app').innerHTML=renderGame(v);let hand=document.querySelector('.hand');if(hand){hand.scrollLeft=oldScroll;if(!reduceMotion())for(let el of hand.querySelectorAll('[data-card]')){let a=oldRects.get(el.dataset.card),b=el.getBoundingClientRect();if(a&&Math.abs(a.x-b.x)>1&&validRect(b))el.animate([{transform:`translate3d(${a.x-b.x}px,0,0)`},{transform:'translate3d(0,0,0)'}],{duration:400,easing:'cubic-bezier(.22,.8,.24,1)'})}}if(oldLog&&document.querySelector('.mobilelog'))document.querySelector('.mobilelog').open=true;let current=v.players[v.turn];if(v.phase==='end'){let ranks=v.players.slice().sort((a,b)=>a.rank-b.rank);modal(`<div class="winicon">🏆</div><h2>Hasil permainan</h2><p class="muted">${esc(ranks[0].name)} meraih peringkat pertama!</p><div class="ranklist">${ranks.map(p=>`<div class="rankrow ${p.id===myId?'rankme':''}"><b>${p.rank===1?'🥇':p.rank===2?'🥈':p.rank===3?'🥉':'#'+p.rank}</b><span>${esc(p.name)}${p.id===myId?' · Kamu':''}</span><small>${p.rank===ranks.length&&p.count?'Sisa '+p.count+' kartu':'Selesai'}</small></div>`).join('')}</div>${mode!=='guest'?'<button class="btn primary" onclick="begin()">Main lagi</button><button class="btn ghost" onclick="backLobby()">Kembali ke ruang</button>':'<p class="muted">Menunggu Host memulai ronde berikutnya…</p>'}<button class="btn ghost" onclick="home(true)">Keluar</button>`,'end-'+v.rev);return}if(current.id===myId&&!current.bot&&v.pending){if(v.pending.kind==='challenge'){modal('')}else modal(`<h2>Tukar kartu (7)</h2><p class="muted">Pilih pemain untuk bertukar semua kartu.</p>${v.players.filter(p=>p.id!==myId&&!p.rank).map(p=>`<button class="btn ghost" onclick="swapByIndex(${v.players.indexOf(p)})">${esc(p.name)} · ${p.count} kartu</button>`).join('')}`,'swap-'+v.rev);return}if(!modalKey.startsWith('wild-')||!v.playable.includes(chosenCard))modal('')}
 function swapByIndex(i){let p=view?.players[i];if(p)dispatch({type:'swap',target:p.id})}
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const reduceMotion=()=>window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -714,5 +731,5 @@ function render(){let v=view;if(mode==='home'||!v||v.phase==='lobby'){cancelVisu
 
 render();window.unoStarted=true;
 // Online transport loads independently; offline play never waits on the CDN.
-(function(){function loadScript(src,cb){var sc=document.createElement('script');sc.async=true;sc.src=src;sc.onload=cb;sc.onerror=function(){console.warn('Mode online tidak tersedia; mode lawan bot tetap aktif.');};document.head.appendChild(sc);}loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js',function(){loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js',function(){loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js',function(){var fb=getFb();if(!fb||mode!=='home')return;var offAuth=fb.auth.onAuthStateChanged(function(){offAuth();if(mode!=='home')return;try{let gs=JSON.parse(sessionStorage.getItem('uno_guest_session')||'null');if(gs&&Date.now()-gs.ts<14400000){joinRoom(gs.room,gs.name,gs.token,gs.pid);return}let hs=JSON.parse(localStorage.getItem('uno_host_session')||'null');if(hs&&Date.now()-hs.ts<14400000&&hs.state?.phase){mode='host';state=hs.state;room=hs.room;myId='host';state.players.forEach(p=>{if(!p.bot&&p.id!=='host')p.connected=false});sync();initHostFb(++networkGeneration);toast('Ruang '+room+' dipulihkan!')}}catch{}});});});});})();
+(function(){function loadScript(src,cb){var sc=document.createElement('script');sc.async=true;sc.src=src;sc.onload=cb;sc.onerror=function(){console.warn('Mode online belum tersedia; mode solo melawan bot tetap bisa dimainkan.');};document.head.appendChild(sc);}loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js',function(){loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js',function(){loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js',function(){var fb=getFb();if(!fb||mode!=='home')return;var offAuth=fb.auth.onAuthStateChanged(function(){offAuth();if(mode!=='home')return;try{let gs=JSON.parse(sessionStorage.getItem('uno_guest_session')||'null');if(gs&&Date.now()-gs.ts<14400000){joinRoom(gs.room,gs.name,gs.token,gs.pid);return}let hs=JSON.parse(localStorage.getItem('uno_host_session')||'null');if(hs&&Date.now()-hs.ts<14400000&&hs.state?.phase){mode='host';state=hs.state;room=hs.room;myId='host';state.players.forEach(p=>{if(!p.bot&&p.id!=='host')p.connected=false});sync();initHostFb(++networkGeneration);toast('Kembali ke meja '+room+'!')}}catch{}});});});});})();
 </script></body></html>
