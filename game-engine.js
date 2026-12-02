@@ -149,7 +149,7 @@ function advance(s, n = 1) {
 function legal(s, p, c) {
   if (s.phase !== 'game' || s.pending || s.players[s.turn].id !== p.id) return false;
   if (s.drawn !== null && s.drawn !== c.id) return false;
-  if (s.debt) return s.rules.stack && c.v === s.debtType;
+  if (s.debt) return s.rules.stack && (c.v === s.debtType || (s.debtType === '+2' && c.v === '+4'));
   if (c.v === '+4' && !s.rules.challenge && !s.rules.stack && p.hand.some(x => x.c === s.color)) {
     return false;
   }
