@@ -148,8 +148,8 @@ function advance(s, n = 1) {
 
 function legal(s, p, c) {
   if (s.phase !== 'game' || s.pending || s.players[s.turn].id !== p.id) return false;
-  if (s.drawn !== null && s.drawn !== c.id) return false;
   if (s.debt) return s.rules.stack && (c.v === s.debtType || (s.debtType === '+2' && c.v === '+4'));
+  if (s.drawn != null && s.drawn !== c.id) return false;
   if (c.v === '+4' && !s.rules.challenge && !s.rules.stack && p.hand.some(x => x.c === s.color)) {
     return false;
   }
@@ -337,7 +337,8 @@ function action(s, id, a) {
   }
 
   if (a.type === 'pass') {
-    if (s.drawn === null) return 'Ambil kartu terlebih dahulu.';
+    if (s.debt) return 'Selesaikan penalti terlebih dahulu.';
+    if (s.drawn == null) return 'Ambil kartu terlebih dahulu.'
     if (s.rules.forcePlay) return 'Kartu yang dapat dimainkan wajib dimainkan.';
     s.catchable = null;
     pushLog(s, p.name + ' melewati giliran.');
@@ -347,7 +348,7 @@ function action(s, id, a) {
   }
 
   if (a.type === 'draw') {
-    if (s.drawn !== null) return 'Mainkan kartu baru atau lewati giliran.';
+    if (!s.debt && s.drawn != null) return 'Mainkan kartu baru atau lewati giliran.'
     s.catchable = null;
     if (s.debt) {
       const count = take(s, p, s.debt, 'penalty').length;
@@ -601,7 +602,7 @@ function botAction(s, p) {
       legal(s, p, c) &&
       !(c.v === '+4' && !s.rules.challenge && !s.rules.stack && p.hand.some(x => x.c === s.color))
   );
-  if (!cs.length) return { type: s.drawn !== null ? 'pass' : 'draw' };
+  if (!cs.length) return { type: s.debt || s.drawn == null ? 'draw' : 'pass' };
   cs.sort((a, b) => (a.c === 'wild' ? 1 : 0) - (b.c === 'wild' ? 1 : 0));
   const c = cs[0];
   if (p.hand.length === 2 && s.called !== p.id) return { type: 'uno' };
